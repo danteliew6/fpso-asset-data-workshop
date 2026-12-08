@@ -1,0 +1,12 @@
+# Fleet Maintenance: add these under Configure > Data (Add tables / metric views)
+# Replace <catalog> and <schema_prefix> (use an empty prefix for shared schemas)
+
+<catalog>.<schema_prefix>gold.mv_assets    [metric view]  Equipment register KPIs: assets, critical share, age, by vessel, system, class, status, manufacturer
+<catalog>.<schema_prefix>gold.mv_maintenance    [metric view]  Maintenance work-order KPIs: work orders, corrective share, downtime, cost, by vessel, region, system, class, failure mode, time
+<catalog>.<schema_prefix>gold.dim_vendor    [table]  Equipment manufacturers and suppliers
+<catalog>.<schema_prefix>gold.dim_vessel    [table]  Vessels (name, region, type)
+<catalog>.<schema_prefix>gold.dim_equipment    [table]  Equipment register, one row per item, latest version
+
+# Joins (Configure > Data > table > Join relationships, many-to-one)
+<catalog>.<schema_prefix>gold.dim_equipment.vessel_id = <catalog>.<schema_prefix>gold.dim_vessel.vessel_id
+<catalog>.<schema_prefix>gold.dim_equipment.vendor_id = <catalog>.<schema_prefix>gold.dim_vendor.vendor_id

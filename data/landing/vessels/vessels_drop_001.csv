@@ -1,0 +1,7 @@
+vessel_id,vessel_name,region,vessel_type,in_service_year,operator_status
+V01,FPSO Meridian,Atlantic Basin,FPSO,2019,Operating
+V02,FPSO Harbour Star,West Africa,FPSO,2016,Operating
+V03,FPSO Cendana,Southeast Asia,FPSO,2014,Operating
+V04,FPSO Taman Laut,Southeast Asia,FSO,2012,Operating
+V05,FPSO Selatan,Atlantic Basin,FPSO,2022,Operating
+V06,FPSO Orchid,Oceania,FPSO,2018,Operating

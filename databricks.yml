@@ -1,0 +1,114 @@
+# OPTIONAL facilitator / CLI path. Attendees normally use a Databricks Git folder and the workspace UI (see README).
+# This bundle deploys the same pipeline + 3-task setup job so a facilitator can pre-build or test an environment from the CLI.
+#
+#   databricks bundle deploy -t dev --var schema_prefix=alice_ [-p <profile>]
+#   databricks bundle run workshop_setup -t dev --var schema_prefix=alice_ [-p <profile>]
+#
+# Shared catalog, personal schemas: every layer schema is named <schema_prefix><layer>
+# (alice_raw, alice_bronze, alice_silver, alice_gold, alice_docs, alice_security), so many attendees can use ONE catalog.
+# Dev-mode resources (pipeline, jobs) are already namespaced per user, and the deployment folder includes the prefix.
+bundle:
+  name: fpso-asset-data-workshop
+
+# No sync excludes on purpose: a pattern such as docs/** also matches data/docs/** (the PDFs) in this CLI, so everything in the repo is synced (about 8 MB).
+
+variables:
+  catalog:
+    description: Unity Catalog catalog for the workshop. Shared catalogs are fine; each attendee gets personal schemas via schema_prefix.
+    default: fleet_workshop
+  schema_prefix:
+    description: "Prefix for YOUR schemas, e.g. alice_ (ends with an underscore). Empty = unprefixed schemas (single-user catalogs only)."
+    default: ""
+  create_catalog:
+    description: "Set to 'true' only if the catalog does not exist yet and you may create it. Leave 'false' for a shared, pre-created catalog."
+    default: "false"
+workspace:
+  root_path: ~/.bundle/${bundle.name}/${var.schema_prefix}${bundle.target}
+
+resources:
+  pipelines:
+    asset_master:
+      name: asset_master
+      catalog: ${var.catalog}
+      schema: ${var.schema_prefix}bronze
+      serverless: true
+      channel: CURRENT
+      continuous: false
+      parameters:
+        catalog: ${var.catalog}
+        schema_prefix: ${var.schema_prefix}
+      libraries:
+        - glob:
+            include: pipelines/asset_master/**
+
+  jobs:
+    # Optional facilitator path. Attendees normally create the same 3-task job in the UI (see README).
+    workshop_setup:
+      name: workshop_setup
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema_prefix
+          default: ${var.schema_prefix}
+        - name: create_catalog
+          default: ${var.create_catalog}
+      tasks:
+        - task_key: setup
+          notebook_task:
+            notebook_path: notebooks/00_setup.sql
+            base_parameters:
+              catalog: "{{job.parameters.catalog}}"
+              schema_prefix: "{{job.parameters.schema_prefix}}"
+              create_catalog: "{{job.parameters.create_catalog}}"
+        - task_key: run_pipeline
+          depends_on:
+            - task_key: setup
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.asset_master.id}
+            full_refresh: false
+        - task_key: quality_checks
+          depends_on:
+            - task_key: run_pipeline
+          notebook_task:
+            notebook_path: notebooks/00b_pipeline_checks.sql
+            base_parameters:
+              catalog: "{{job.parameters.catalog}}"
+              schema_prefix: "{{job.parameters.schema_prefix}}"
+
+    # Optional, about 10 min: parse and extract the PDFs (Module 4). Needs the document AI functions in your region.
+    docs_build:
+      name: docs_build
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema_prefix
+          default: ${var.schema_prefix}
+      tasks:
+        - task_key: document_intelligence
+          notebook_task:
+            notebook_path: notebooks/04_document_intelligence.sql
+            base_parameters:
+              catalog: "{{job.parameters.catalog}}"
+              schema_prefix: "{{job.parameters.schema_prefix}}"
+              threshold: "0.9"
+
+    # Drops ONLY the schemas that carry your prefix (refuses to run with an empty prefix).
+    workshop_cleanup:
+      name: workshop_cleanup
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema_prefix
+          default: ${var.schema_prefix}
+      tasks:
+        - task_key: drop_my_schemas
+          notebook_task:
+            notebook_path: notebooks/99_cleanup.sql
+            base_parameters:
+              catalog: "{{job.parameters.catalog}}"
+              schema_prefix: "{{job.parameters.schema_prefix}}"
+
+targets:
+  dev:
+    default: true
+    mode: development

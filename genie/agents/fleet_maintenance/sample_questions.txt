@@ -1,0 +1,4 @@
+Which vessel has the highest corrective share?
+What is the maintenance cost trend by quarter?
+Which equipment class has the most downtime?
+How many criticality A assets does each vessel have?

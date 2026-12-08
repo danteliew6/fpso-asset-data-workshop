@@ -1,0 +1,4 @@
+How many active assets does each vessel have?
+Which manufacturer supplies the most active equipment?
+Which equipment classes have the longest overhaul tasks?
+What share of assets on each vessel are criticality A?

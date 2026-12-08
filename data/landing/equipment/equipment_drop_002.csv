@@ -1,0 +1,56 @@
+equipment_id,tag,description,equipment_class,vessel_id,system_code,system_name,parent_equipment_id,vendor_id,model,criticality,install_date,status,rated_value,rated_unit,last_modified,is_deleted
+EQ00054,01-PG-UPS-1206,UPS Unit 1206,UPS Unit,V01,PG,Power Generation,,VN016,H119-X,B,2021-06-08,Out of Service,160.6,kVA,2026-09-08,N
+EQ00439,02-WI-F-1412,Seawater Filter 1412 (rev),Seawater Filter,V02,WI,Water Injection,,VN018,F936-L,B,2019-08-20,In Service,852.4,m3/h,2026-09-08,N
+EQ00957,04-CP-HX-1307,Crude Heater 1307 (rev),Crude Heater,V04,CP,Crude Processing,,VN015,H732-L,A,2022-01-20,In Service,1851.4,kW,2026-09-08,N
+EQ00105,01-CP-AN-1302,Process Analyser 1302,Process Analyser,V01,CP,Crude Processing,,VN017,H817-L,B,2020-02-05,In Service,,n/a,2026-09-08,N
+EQ01056,04-OF-H-1614,Offloading Hose Reel 1614 (rev),Offloading Hose Reel,V04,OF,Offloading,,VN008,E380-L,A,2023-02-12,Standby,230.4,m,2026-09-08,N
+EQ00944,04-CP-S-1305,Separator 1305,Separator,V04,CP,Crude Processing,,VN020,B279-X,B,2018-05-19,In Service,32.4,m3,2026-09-08,N
+EQ01108,04-SS-FP-1805,Fire Pump 1805,Fire Pump,V04,SS,Safety Systems,,VN004,A924-L,C,2016-04-04,In Service,150.0,kW,2026-09-08,N
+EQ00352,02-PG-G-1206,Turbo Generator 1206,Turbo Generator,V02,PG,Power Generation,EQ00330,VN005,E861-L,B,2019-06-09,Standby,16704.6,kW,2026-09-08,N
+EQ00217,01-TM-WN-1702,Mooring Winch 1702,Mooring Winch,V01,TM,Turret & Mooring,EQ00214,VN008,F491-L,C,2024-07-13,Under Maintenance,220.7,t,2026-09-08,N
+EQ00183,01-UT-WM-1509,Watermaker 1509,Watermaker,V01,UT,Utilities,EQ00146,VN018,H353-M,C,2019-05-13,In Service,64.7,m3/d,2026-09-08,N
+EQ00842,03-SS-LB-1802,Lifeboat Davit 1802 (rev),Lifeboat Davit,V03,SS,Safety Systems,EQ00840,VN004,D147-X,B,2023-09-10,In Service,5.3,t,2026-09-08,N
+EQ00113,01-CP-S-1307,Separator 1307 (rev),Separator,V01,CP,Crude Processing,,VN015,A278-L,A,2023-12-14,In Service,34.8,m3,2026-09-08,N
+EQ00325,02-GC-P-1106,Lube Oil Pump 1106,Lube Oil Pump,V02,GC,Gas Compression,EQ00290,VN003,B353-X,A,2019-09-27,Under Maintenance,72.3,kW,2026-09-08,N
+EQ01354,05-SS-FD-1803,Fire & Gas Detector 1803 (rev),Fire & Gas Detector,V05,SS,Safety Systems,EQ01346,VN017,H687-X,A,2024-07-27,In Service,,n/a,2026-09-08,N
+EQ01363,05-SS-FD-1805,Fire & Gas Detector 1805,Fire & Gas Detector,V05,SS,Safety Systems,,VN004,H945-M,B,2024-03-22,In Service,,n/a,2026-09-08,N
+EQ01351,05-SS-LB-1804,Lifeboat Davit 1804,Lifeboat Davit,V05,SS,Safety Systems,EQ01346,VN011,B830-L,A,2022-08-08,Standby,6.3,t,2026-09-08,N
+EQ00057,01-PG-TR-1205,Transformer 1205,Transformer,V01,PG,Power Generation,,VN016,A419-X,B,2021-07-13,In Service,842.0,kVA,2026-09-08,N
+EQ01292,05-OF-H-1606,Offloading Hose Reel 1606,Offloading Hose Reel,V05,OF,Offloading,EQ01272,VN008,E872-L,C,2025-08-21,In Service,165.7,m,2026-09-08,N
+EQ01353,05-SS-FD-1802,Fire & Gas Detector 1802,Fire & Gas Detector,V05,SS,Safety Systems,,VN004,D469-X,B,2022-10-14,Under Maintenance,,n/a,2026-09-08,N
+EQ01286,05-OF-CR-1607,Offloading Crane 1607,Offloading Crane,V05,OF,Offloading,EQ01272,VN011,F780-M,B,2023-02-11,In Service,7.4,t,2026-09-08,N
+EQ00532,02-TM-WN-1705,Mooring Winch 1705,Mooring Winch,V02,TM,Turret & Mooring,EQ00517,VN008,B119-L,C,2020-11-13,In Service,294.9,t,2026-09-08,N
+EQ00195,01-OF-CR-1605,Offloading Crane 1605,Offloading Crane,V01,OF,Offloading,EQ00184,VN011,C631-M,B,2024-11-16,Standby,18.2,t,2026-09-08,N
+EQ01118,05-GC-V-1102,Suction Scrubber 1102,Suction Scrubber,V05,GC,Gas Compression,,VN020,A972-X,A,2022-02-22,Under Maintenance,22.5,m3,2026-09-08,N
+EQ00172,01-UT-CH-1510,Chiller 1510 (rev),Chiller,V01,UT,Utilities,EQ00146,VN014,H189-X,C,2022-06-22,In Service,667.6,kW,2026-09-08,N
+EQ00482,02-OF-H-1603,Offloading Hose Reel 1603,Offloading Hose Reel,V02,OF,Offloading,,VN008,A889-L,B,2023-02-04,Out of Service,223.6,m,2026-09-08,N
+EQ00757,03-UT-WM-1505,Watermaker 1505 (rev),Watermaker,V03,UT,Utilities,,VN018,E449-M,B,2024-02-24,In Service,176.9,m3/d,2026-09-08,N
+EQ01402,06-GC-P-1104,Lube Oil Pump 1104,Lube Oil Pump,V06,GC,Gas Compression,EQ01379,VN003,F479-M,A,2018-02-22,In Service,15.4,kW,2026-09-08,N
+EQ01438,06-PG-UPS-1211,UPS Unit 1211 (rev),UPS Unit,V06,PG,Power Generation,,VN016,C855-L,A,2025-01-28,In Service,161.9,kVA,2026-09-08,N
+EQ01538,06-UT-AC-1502,Air Compressor 1502 (rev),Air Compressor,V06,UT,Utilities,,VN001,A503-M,B,2022-08-05,In Service,83.2,kW,2026-09-08,N
+EQ01260,05-UT-WM-1514,Watermaker 1514,Watermaker,V05,UT,Utilities,,VN018,D330-M,C,2024-04-03,Standby,151.1,m3/d,2026-09-08,N
+EQ01171,05-PG-TR-1208,Transformer 1208 (rev),Transformer,V05,PG,Power Generation,,VN016,B337-X,A,2024-02-07,Standby,4274.6,kVA,2026-09-08,N
+EQ01051,04-OF-H-1612,Offloading Hose Reel 1612,Offloading Hose Reel,V04,OF,Offloading,EQ01018,VN008,F958-M,C,2013-08-26,In Service,182.7,m,2026-09-08,N
+EQ01220,05-WI-P-1411,Water Injection Pump 1411 (rev),Water Injection Pump,V05,WI,Water Injection,,VN011,A421-M,C,2022-05-28,In Service,1741.2,kW,2026-09-08,N
+EQ01034,04-OF-H-1606,Offloading Hose Reel 1606,Offloading Hose Reel,V04,OF,Offloading,,VN008,B137-M,A,2022-04-14,Standby,254.9,m,2026-09-08,N
+EQ01598,06-SS-LB-1801,Lifeboat Davit 1801 (rev),Lifeboat Davit,V06,SS,Safety Systems,,VN011,G870-M,A,2022-07-03,In Service,4.7,t,2026-09-08,N
+EQ01198,05-CP-P-1306,Crude Transfer Pump 1306 (rev),Crude Transfer Pump,V05,CP,Crude Processing,EQ01174,VN011,A374-X,A,2024-09-26,In Service,243.2,kW,2026-09-08,N
+EQ00919,04-PG-TR-1205,Transformer 1205,Transformer,V04,PG,Power Generation,,VN016,A651-L,C,2013-05-27,In Service,2749.2,kVA,2026-09-08,N
+EQ00301,02-GC-KT-1103,Compressor Turbine Driver 1103 (rev),Compressor Turbine Driver,V02,GC,Gas Compression,EQ00290,VN002,H455-X,B,2016-12-09,In Service,5603.1,kW,2026-09-08,N
+EQ00230,01-TM-SW-1707,Fluid Swivel 1707,Fluid Swivel,V01,TM,Turret & Mooring,EQ00214,VN012,D812-X,B,2024-07-08,Under Maintenance,22.9,bar,2026-09-08,N
+EQ00911,04-PG-UPS-1206,UPS Unit 1206 (rev),UPS Unit,V04,PG,Power Generation,EQ00898,VN016,G400-X,A,2022-03-28,In Service,177.7,kVA,2026-09-08,N
+EQ01665,04-SS-FD-3564,Fire & Gas Detector 3564,Fire & Gas Detector,V04,SS,Safety Systems,,VN017,N144-M,B,2026-08-24,In Service,,n/a,2026-09-08,N
+EQ01666,06-PG-SW-3565,Switchboard 3565,Switchboard,V06,PG,Power Generation,,VN016,N909-M,B,2026-08-31,In Service,5.2,kV,2026-09-08,N
+EQ01667,01-SS-FP-3566,Fire Pump 3566,Fire Pump,V01,SS,Safety Systems,,VN003,N599-M,A,2026-07-12,In Service,756.4,kW,2026-09-08,N
+EQ01668,05-WI-F-3567,Seawater Filter 3567,Seawater Filter,V05,WI,Water Injection,,VN018,N462-M,A,2026-07-10,In Service,798.3,m3/h,2026-09-08,N
+EQ01669,06-TM-SW-3568,Fluid Swivel 3568,Fluid Swivel,V06,TM,Turret & Mooring,,VN012,N755-M,A,2026-07-31,In Service,47.0,bar,2026-09-08,N
+EQ01670,06-UT-WM-3569,Watermaker 3569,Watermaker,V06,UT,Utilities,,VN018,N659-M,B,2026-08-22,In Service,188.4,m3/d,2026-09-08,N
+EQ01671,04-GC-E-3570,Gas Cooler 3570,Gas Cooler,V04,GC,Gas Compression,,VN015,N623-M,A,2026-09-03,In Service,1609.9,kW,2026-09-08,N
+EQ01672,02-OF-H-3571,Offloading Hose Reel 3571,Offloading Hose Reel,V02,OF,Offloading,,VN008,N245-M,A,2026-07-10,In Service,171.1,m,2026-09-08,N
+EQ01673,02-TM-CH-3572,Chain Stopper 3572,Chain Stopper,V02,TM,Turret & Mooring,,VN012,N100-M,B,2026-08-02,In Service,1172.1,t,2026-09-08,N
+EQ01674,02-UT-WM-3573,Watermaker 3573,Watermaker,V02,UT,Utilities,,VN018,N728-M,A,2026-08-11,In Service,44.7,m3/d,2026-09-08,N
+EQ01675,03-TM-CH-3574,Chain Stopper 3574,Chain Stopper,V03,TM,Turret & Mooring,,VN012,N870-M,B,2026-07-31,In Service,903.0,t,2026-09-08,N
+EQ01676,04-GC-P-3575,Lube Oil Pump 3575,Lube Oil Pump,V04,GC,Gas Compression,,VN003,N191-M,A,2026-08-25,In Service,89.9,kW,2026-09-08,N
+EQ01677,01-WI-F-3576,Seawater Filter 3576,Seawater Filter,V01,WI,Water Injection,,VN018,N940-M,C,2026-07-24,In Service,729.6,m3/h,2026-09-08,N
+EQ01678,02-WI-F-3577,Seawater Filter 3577,Seawater Filter,V02,WI,Water Injection,,VN018,N100-M,B,2026-08-23,In Service,256.9,m3/h,2026-09-08,N
+EQ01679,03-OF-CR-3578,Offloading Crane 3578,Offloading Crane,V03,OF,Offloading,,VN011,N510-M,B,2026-07-16,In Service,29.5,t,2026-09-08,N

@@ -1,0 +1,12 @@
+question,expected_sql,note
+How many active assets are there in total?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment WHERE NOT is_decommissioned,
+How many active assets does each region have?,"SELECT v.region, COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment e JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned GROUP BY v.region",
+Which vessel has the most active criticality A assets?,SELECT v.vessel_name FROM <catalog>.<schema_prefix>gold.dim_equipment e JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned AND e.criticality='A' GROUP BY v.vessel_name ORDER BY COUNT(*) DESC LIMIT 1,
+What is the average age in years of active assets by process system?,"SELECT system_name, AVG(age_years) FROM <catalog>.<schema_prefix>gold.dim_equipment WHERE NOT is_decommissioned GROUP BY system_name",
+How many active assets are out of service on each vessel?,"SELECT v.vessel_name, COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment e JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned AND e.status='Out of Service' GROUP BY v.vessel_name",
+Which manufacturer supplies the most active equipment?,SELECT d.vendor_name FROM <catalog>.<schema_prefix>gold.dim_equipment e JOIN <catalog>.<schema_prefix>gold.dim_vendor d USING (vendor_id) WHERE NOT e.is_decommissioned GROUP BY d.vendor_name ORDER BY COUNT(*) DESC LIMIT 1,
+How many active assets were installed in 2020 or later?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment WHERE NOT is_decommissioned AND install_date >= '2020-01-01',
+Which equipment class has the largest estimated hours for its overhaul task?,SELECT equipment_class FROM <catalog>.<schema_prefix>gold.dim_task WHERE task_name LIKE '%Overhaul%' ORDER BY est_hours DESC LIMIT 1,
+How many tasks are in the maintenance task library for each discipline?,"SELECT discipline, COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_task GROUP BY discipline",
+What share of active assets are criticality A?,SELECT SUM(CASE WHEN criticality='A' THEN 1 ELSE 0 END)/COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment WHERE NOT is_decommissioned,
+Who is the responsible engineer for equipment 01-GC-K-1101?,,Expected: Genie declines (no SQL). Not addable as a benchmark; ask it in chat.

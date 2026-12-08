@@ -1,0 +1,12 @@
+# Fleet Asset Register: add these under Configure > Data (Add tables / metric views)
+# Replace <catalog> and <schema_prefix> (use an empty prefix for shared schemas)
+
+<catalog>.<schema_prefix>gold.mv_assets    [metric view]  Equipment register KPIs: assets, active assets, critical share, average age, out-of-service assets, by vessel, region, system, class, status, manufacturer, install year
+<catalog>.<schema_prefix>gold.dim_equipment    [table]  Equipment register, one row per item, latest version. tag is the functional location tag.
+<catalog>.<schema_prefix>gold.dim_vessel    [table]  Vessels (name, region, type, in-service year)
+<catalog>.<schema_prefix>gold.dim_vendor    [table]  Equipment manufacturers and suppliers
+<catalog>.<schema_prefix>gold.dim_task    [table]  Preventive maintenance task library: one row per equipment class and task, with interval in days and estimated hours
+
+# Joins (Configure > Data > table > Join relationships, many-to-one)
+<catalog>.<schema_prefix>gold.dim_equipment.vessel_id = <catalog>.<schema_prefix>gold.dim_vessel.vessel_id
+<catalog>.<schema_prefix>gold.dim_equipment.vendor_id = <catalog>.<schema_prefix>gold.dim_vendor.vendor_id

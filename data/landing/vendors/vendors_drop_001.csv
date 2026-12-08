@@ -1,0 +1,21 @@
+vendor_id,vendor_name,country,category,approved,last_modified
+VN001,Atlas Marine,Japan,OEM,Y,2026-09-01
+VN002,Nordwind Turbo,Germany,OEM,Y,2026-09-01
+VN003,Kaiyo Pumps,Japan,Service,Y,2026-09-01
+VN004,Sentinel Safety,Brazil,Distributor,Y,2026-09-01
+VN005,Borealis Power,Norway,OEM,Y,2026-09-01
+VN006,Tamarind Valves,Germany,Service,Y,2026-09-01
+VN007,Helios Controls,Malaysia,OEM,N,2026-09-01
+VN008,Orca Hydraulics,Germany,Distributor,Y,2026-09-01
+VN009,Pacific Sealtech,Norway,OEM,N,2026-09-01
+VN010,Vanguard Filtration,USA,Distributor,Y,2026-09-01
+VN011,Ironbridge Cranes,Germany,Distributor,Y,2026-09-01
+VN012,Meridian Bearings,Japan,Distributor,Y,2026-09-01
+VN013,Coralline Cables,USA,Distributor,Y,2026-09-01
+VN014,Zephyr HVAC,Norway,Service,N,2026-09-01
+VN015,Triton Heat Exchange,Malaysia,OEM,N,2026-09-01
+VN016,Aurora Instruments,Japan,Service,Y,2026-09-01
+VN017,Kestrel Analytics,Brazil,Distributor,Y,2026-09-01
+VN018,Lumina Electrics,Japan,OEM,Y,2026-09-01
+VN019,Bayu Engineering,UK,OEM,Y,2026-09-01
+VN020,Strata Coatings,Japan,Distributor,Y,2026-09-01

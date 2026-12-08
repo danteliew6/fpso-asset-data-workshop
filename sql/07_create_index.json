@@ -1,0 +1,12 @@
+{
+  "name": "<catalog>.<schema_prefix>docs.doc_chunks_index",
+  "endpoint_name": "fleet-workshop-vs",
+  "primary_key": "chunk_id",
+  "index_type": "DELTA_SYNC",
+  "delta_sync_index_spec": {
+    "source_table": "<catalog>.<schema_prefix>docs.doc_chunks",
+    "pipeline_type": "TRIGGERED",
+    "embedding_source_columns": [{"name": "chunk_to_embed", "embedding_model_endpoint_name": "databricks-gte-large-en"}],
+    "columns_to_sync": ["chunk_id", "chunk_text", "page_id", "file_name", "doc_type", "source_uri", "tag", "vessel_id"]
+  }
+}

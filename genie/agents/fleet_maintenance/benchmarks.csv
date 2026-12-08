@@ -1,0 +1,17 @@
+question,expected_sql,note
+How many work orders are there in total?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order,
+What is the corrective share of work orders by vessel?,"SELECT v.vessel_name, SUM(CASE WHEN f.is_corrective THEN 1 ELSE 0 END)/COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order f JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) GROUP BY v.vessel_name",
+Which vessel had the most downtime hours?,SELECT v.vessel_name FROM <catalog>.<schema_prefix>gold.fact_work_order f JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) GROUP BY v.vessel_name ORDER BY SUM(f.downtime_hours) DESC LIMIT 1,
+What was the total maintenance cost in 2025?,SELECT SUM(total_cost_usd) FROM <catalog>.<schema_prefix>gold.fact_work_order WHERE YEAR(opened_date)=2025,
+What are the top 5 failure modes by number of corrective work orders?,"SELECT failure_mode, COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order WHERE is_corrective AND failure_mode IS NOT NULL GROUP BY failure_mode ORDER BY 2 DESC LIMIT 5",
+How many active criticality A assets are out of service?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment WHERE criticality='A' AND status='Out of Service' AND NOT is_decommissioned,
+What is the average downtime per corrective work order in the Gas Compression system?,SELECT SUM(f.downtime_hours)/COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order f JOIN <catalog>.<schema_prefix>gold.dim_equipment e USING (equipment_id) WHERE f.is_corrective AND e.system_name='Gas Compression',
+How many active assets does each vessel have?,"SELECT v.vessel_name, COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_equipment e JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned GROUP BY v.vessel_name",
+Which equipment class has the highest average age?,SELECT equipment_class FROM <catalog>.<schema_prefix>gold.dim_equipment WHERE NOT is_decommissioned GROUP BY equipment_class ORDER BY AVG(age_years) DESC LIMIT 1,
+Show the monthly maintenance cost for 2026.,"SELECT DATE_TRUNC('MONTH', opened_date), SUM(total_cost_usd) FROM <catalog>.<schema_prefix>gold.fact_work_order WHERE YEAR(opened_date)=2026 GROUP BY 1",
+What is the cost per work order by region?,"SELECT v.region, SUM(f.total_cost_usd)/COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order f JOIN <catalog>.<schema_prefix>gold.dim_vessel v USING (vessel_id) GROUP BY v.region",
+How many work orders are still open?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order WHERE closed_date IS NULL,
+Which 5 manufacturers have the most corrective work orders?,"SELECT d.vendor_name, COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order f JOIN <catalog>.<schema_prefix>gold.dim_equipment e USING (equipment_id) JOIN <catalog>.<schema_prefix>gold.dim_vendor d ON e.vendor_id=d.vendor_id WHERE f.is_corrective GROUP BY d.vendor_name ORDER BY 2 DESC LIMIT 5",
+What share of all work is planned maintenance?,SELECT SUM(CASE WHEN wo_type='PM' THEN 1 ELSE 0 END)/COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order,
+Which 5 equipment tags have the most corrective work orders?,"SELECT e.tag, COUNT(*) FROM <catalog>.<schema_prefix>gold.fact_work_order f JOIN <catalog>.<schema_prefix>gold.dim_equipment e USING (equipment_id) WHERE f.is_corrective GROUP BY e.tag ORDER BY 2 DESC, 1 LIMIT 5",
+What will the downtime be next year for FPSO Meridian?,,Expected: Genie declines (no SQL). Not addable as a benchmark; ask it in chat.

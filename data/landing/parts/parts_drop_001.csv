@@ -1,0 +1,182 @@
+part_no,description,equipment_class,vendor_id,unit_cost_usd,lead_time_days,stock_qty,last_modified
+P00001,Impeller for Gas Compressor,Gas Compressor,VN002,808.68,14,14,2026-09-01
+P00002,Coupling for Gas Compressor,Gas Compressor,VN002,261.4,21,15,2026-09-01
+P00003,Sensor for Gas Compressor,Gas Compressor,VN002,984.8,14,17,2026-09-01
+P00004,Fuse set for Gas Compressor,Gas Compressor,VN001,139.91,90,4,2026-09-01
+P00005,Valve trim for Gas Compressor,Gas Compressor,VN002,198.45,120,10,2026-09-01
+P00006,Fuse set for Gas Compressor,Gas Compressor,VN001,243.02,45,23,2026-09-01
+P00007,Impeller for Gas Compressor,Gas Compressor,VN002,553.8,60,15,2026-09-01
+P00008,Impeller for Compressor Turbine Driver,Compressor Turbine Driver,VN005,737.87,21,4,2026-09-01
+P00009,Impeller for Compressor Turbine Driver,Compressor Turbine Driver,VN005,3473.53,7,23,2026-09-01
+P00010,Seal kit for Compressor Turbine Driver,Compressor Turbine Driver,VN002,555.27,60,13,2026-09-01
+P00011,Sensor for Compressor Turbine Driver,Compressor Turbine Driver,VN002,366.05,21,8,2026-09-01
+P00012,Filter element for Gas Cooler,Gas Cooler,VN015,3088.32,45,0,2026-09-01
+P00013,Seal kit for Gas Cooler,Gas Cooler,VN015,372.88,21,5,2026-09-01
+P00014,Sensor for Gas Cooler,Gas Cooler,VN015,228.78,90,2,2026-09-01
+P00015,Valve trim for Gas Cooler,Gas Cooler,VN015,1189.35,7,2,2026-09-01
+P00016,Bearing set for Gas Cooler,Gas Cooler,VN015,154.58,14,23,2026-09-01
+P00017,Seal kit for Gas Cooler,Gas Cooler,VN015,24.29,120,1,2026-09-01
+P00018,Relay for Gas Cooler,Gas Cooler,VN015,97.4,60,21,2026-09-01
+P00019,Seal kit for Suction Scrubber,Suction Scrubber,VN020,86.87,14,16,2026-09-01
+P00020,Relay for Suction Scrubber,Suction Scrubber,VN020,479.75,45,7,2026-09-01
+P00021,Filter element for Suction Scrubber,Suction Scrubber,VN020,279.12,30,13,2026-09-01
+P00022,Impeller for Suction Scrubber,Suction Scrubber,VN020,517.56,120,24,2026-09-01
+P00023,Valve trim for Lube Oil Pump,Lube Oil Pump,VN003,416.65,120,6,2026-09-01
+P00024,Sensor for Lube Oil Pump,Lube Oil Pump,VN003,38.16,14,1,2026-09-01
+P00025,Sensor for Lube Oil Pump,Lube Oil Pump,VN003,107.4,90,7,2026-09-01
+P00026,Filter element for Lube Oil Pump,Lube Oil Pump,VN003,370.5,60,14,2026-09-01
+P00027,Fuse set for Turbo Generator,Turbo Generator,VN005,344.01,45,17,2026-09-01
+P00028,Valve trim for Turbo Generator,Turbo Generator,VN005,933.0,30,22,2026-09-01
+P00029,Sensor for Turbo Generator,Turbo Generator,VN002,2074.63,45,5,2026-09-01
+P00030,Impeller for Turbo Generator,Turbo Generator,VN005,451.85,7,14,2026-09-01
+P00031,Coupling for Turbo Generator,Turbo Generator,VN002,762.68,120,19,2026-09-01
+P00032,Impeller for Turbo Generator,Turbo Generator,VN002,92.22,7,19,2026-09-01
+P00033,Fuse set for Transformer,Transformer,VN016,1241.4,7,15,2026-09-01
+P00034,Sensor for Transformer,Transformer,VN016,883.33,30,3,2026-09-01
+P00035,Bearing set for Transformer,Transformer,VN016,349.7,90,3,2026-09-01
+P00036,Relay for Transformer,Transformer,VN016,807.87,90,1,2026-09-01
+P00037,Filter element for Switchboard,Switchboard,VN016,617.27,60,7,2026-09-01
+P00038,Impeller for Switchboard,Switchboard,VN013,607.18,21,0,2026-09-01
+P00039,Bearing set for Switchboard,Switchboard,VN016,2060.37,7,2,2026-09-01
+P00040,Impeller for Switchboard,Switchboard,VN016,43.0,21,11,2026-09-01
+P00041,Relay for Switchboard,Switchboard,VN013,143.7,60,1,2026-09-01
+P00042,Coupling for Switchboard,Switchboard,VN013,104.02,30,4,2026-09-01
+P00043,Coupling for Switchboard,Switchboard,VN016,527.22,7,7,2026-09-01
+P00044,Bearing set for Switchboard,Switchboard,VN016,87.94,30,9,2026-09-01
+P00045,Seal kit for Switchboard,Switchboard,VN016,945.52,7,8,2026-09-01
+P00046,Filter element for UPS Unit,UPS Unit,VN016,1406.55,45,2,2026-09-01
+P00047,Bearing set for UPS Unit,UPS Unit,VN016,5743.1,30,20,2026-09-01
+P00048,Impeller for UPS Unit,UPS Unit,VN016,1562.64,30,11,2026-09-01
+P00049,Relay for UPS Unit,UPS Unit,VN016,141.95,14,1,2026-09-01
+P00050,Seal kit for UPS Unit,UPS Unit,VN016,608.83,90,18,2026-09-01
+P00051,Valve trim for UPS Unit,UPS Unit,VN016,108.63,120,15,2026-09-01
+P00052,Seal kit for Crude Transfer Pump,Crude Transfer Pump,VN003,613.62,30,21,2026-09-01
+P00053,Gasket set for Crude Transfer Pump,Crude Transfer Pump,VN011,120.17,60,7,2026-09-01
+P00054,Seal kit for Crude Transfer Pump,Crude Transfer Pump,VN003,277.51,21,10,2026-09-01
+P00055,Impeller for Crude Transfer Pump,Crude Transfer Pump,VN003,94.66,7,2,2026-09-01
+P00056,Coupling for Crude Transfer Pump,Crude Transfer Pump,VN003,1530.62,21,12,2026-09-01
+P00057,Filter element for Crude Transfer Pump,Crude Transfer Pump,VN011,80.83,21,18,2026-09-01
+P00058,Filter element for Separator,Separator,VN020,204.1,60,3,2026-09-01
+P00059,Bearing set for Separator,Separator,VN020,255.49,60,7,2026-09-01
+P00060,Seal kit for Separator,Separator,VN015,414.06,21,3,2026-09-01
+P00061,Bearing set for Separator,Separator,VN015,311.11,21,19,2026-09-01
+P00062,Sensor for Crude Heater,Crude Heater,VN015,288.96,120,10,2026-09-01
+P00063,Relay for Crude Heater,Crude Heater,VN015,59.53,90,9,2026-09-01
+P00064,Filter element for Crude Heater,Crude Heater,VN015,90.93,21,25,2026-09-01
+P00065,Seal kit for Crude Heater,Crude Heater,VN015,356.42,21,2,2026-09-01
+P00066,Coupling for Control Valve,Control Valve,VN007,928.06,7,5,2026-09-01
+P00067,Gasket set for Control Valve,Control Valve,VN007,635.7,21,2,2026-09-01
+P00068,Impeller for Control Valve,Control Valve,VN006,642.84,7,21,2026-09-01
+P00069,Impeller for Control Valve,Control Valve,VN006,232.67,90,6,2026-09-01
+P00070,Fuse set for Control Valve,Control Valve,VN007,199.51,60,18,2026-09-01
+P00071,Coupling for Control Valve,Control Valve,VN007,53.04,90,17,2026-09-01
+P00072,Seal kit for Process Analyser,Process Analyser,VN017,3238.52,30,15,2026-09-01
+P00073,Fuse set for Process Analyser,Process Analyser,VN017,514.16,120,5,2026-09-01
+P00074,Fuse set for Process Analyser,Process Analyser,VN017,27.3,7,21,2026-09-01
+P00075,Bearing set for Process Analyser,Process Analyser,VN017,31.63,21,0,2026-09-01
+P00076,Seal kit for Process Analyser,Process Analyser,VN017,518.52,21,20,2026-09-01
+P00077,Gasket set for Process Analyser,Process Analyser,VN017,580.03,45,2,2026-09-01
+P00078,Sensor for Process Analyser,Process Analyser,VN017,390.22,30,23,2026-09-01
+P00079,Filter element for Process Analyser,Process Analyser,VN017,3096.76,30,22,2026-09-01
+P00080,Filter element for Water Injection Pump,Water Injection Pump,VN003,59.12,7,8,2026-09-01
+P00081,Filter element for Water Injection Pump,Water Injection Pump,VN003,866.82,120,15,2026-09-01
+P00082,Impeller for Water Injection Pump,Water Injection Pump,VN003,608.68,60,22,2026-09-01
+P00083,Gasket set for Water Injection Pump,Water Injection Pump,VN003,407.82,7,13,2026-09-01
+P00084,Valve trim for Seawater Filter,Seawater Filter,VN018,6311.78,120,14,2026-09-01
+P00085,Coupling for Seawater Filter,Seawater Filter,VN018,253.7,30,4,2026-09-01
+P00086,Bearing set for Seawater Filter,Seawater Filter,VN018,128.26,7,5,2026-09-01
+P00087,Relay for Seawater Filter,Seawater Filter,VN018,23.92,45,2,2026-09-01
+P00088,Relay for Seawater Filter,Seawater Filter,VN018,317.26,14,25,2026-09-01
+P00089,Gasket set for Seawater Filter,Seawater Filter,VN018,346.02,7,11,2026-09-01
+P00090,Fuse set for Deaerator,Deaerator,VN020,1843.35,90,14,2026-09-01
+P00091,Seal kit for Deaerator,Deaerator,VN020,176.14,21,2,2026-09-01
+P00092,Relay for Deaerator,Deaerator,VN020,305.8,45,24,2026-09-01
+P00093,Sensor for Deaerator,Deaerator,VN020,683.14,90,12,2026-09-01
+P00094,Gasket set for Deaerator,Deaerator,VN020,514.6,30,18,2026-09-01
+P00095,Valve trim for Deaerator,Deaerator,VN020,263.73,21,5,2026-09-01
+P00096,Valve trim for Deaerator,Deaerator,VN018,190.15,14,9,2026-09-01
+P00097,Sensor for Chiller,Chiller,VN014,2023.01,60,20,2026-09-01
+P00098,Fuse set for Chiller,Chiller,VN014,240.07,7,17,2026-09-01
+P00099,Coupling for Chiller,Chiller,VN014,168.12,45,22,2026-09-01
+P00100,Bearing set for Chiller,Chiller,VN014,230.86,60,25,2026-09-01
+P00101,Gasket set for Chiller,Chiller,VN014,187.9,21,11,2026-09-01
+P00102,Seal kit for Air Compressor,Air Compressor,VN001,435.72,45,6,2026-09-01
+P00103,Seal kit for Air Compressor,Air Compressor,VN001,187.99,120,12,2026-09-01
+P00104,Seal kit for Air Compressor,Air Compressor,VN001,207.1,45,15,2026-09-01
+P00105,Impeller for Air Compressor,Air Compressor,VN001,211.36,45,23,2026-09-01
+P00106,Impeller for Air Compressor,Air Compressor,VN001,285.33,60,18,2026-09-01
+P00107,Coupling for Air Compressor,Air Compressor,VN001,21.46,90,25,2026-09-01
+P00108,Bearing set for Air Compressor,Air Compressor,VN001,187.9,14,5,2026-09-01
+P00109,Impeller for Air Compressor,Air Compressor,VN001,237.85,7,18,2026-09-01
+P00110,Impeller for Air Compressor,Air Compressor,VN001,437.89,21,24,2026-09-01
+P00111,Relay for HVAC Unit,HVAC Unit,VN014,511.31,120,5,2026-09-01
+P00112,Bearing set for HVAC Unit,HVAC Unit,VN014,231.5,14,8,2026-09-01
+P00113,Filter element for HVAC Unit,HVAC Unit,VN014,152.26,30,7,2026-09-01
+P00114,Filter element for HVAC Unit,HVAC Unit,VN014,948.29,60,9,2026-09-01
+P00115,Gasket set for HVAC Unit,HVAC Unit,VN014,346.67,120,7,2026-09-01
+P00116,Bearing set for HVAC Unit,HVAC Unit,VN014,957.08,60,5,2026-09-01
+P00117,Filter element for HVAC Unit,HVAC Unit,VN014,121.39,45,10,2026-09-01
+P00118,Gasket set for Watermaker,Watermaker,VN018,2301.61,21,13,2026-09-01
+P00119,Fuse set for Watermaker,Watermaker,VN018,22.01,120,1,2026-09-01
+P00120,Bearing set for Watermaker,Watermaker,VN018,1189.04,90,25,2026-09-01
+P00121,Impeller for Watermaker,Watermaker,VN018,157.15,120,4,2026-09-01
+P00122,Relay for Watermaker,Watermaker,VN018,305.43,30,6,2026-09-01
+P00123,Seal kit for Offloading Hose Reel,Offloading Hose Reel,VN008,258.46,7,24,2026-09-01
+P00124,Impeller for Offloading Hose Reel,Offloading Hose Reel,VN008,197.83,7,1,2026-09-01
+P00125,Seal kit for Offloading Hose Reel,Offloading Hose Reel,VN008,366.5,21,2,2026-09-01
+P00126,Sensor for Offloading Hose Reel,Offloading Hose Reel,VN008,147.26,30,3,2026-09-01
+P00127,Valve trim for Offloading Hose Reel,Offloading Hose Reel,VN008,520.26,14,24,2026-09-01
+P00128,Gasket set for Offloading Hose Reel,Offloading Hose Reel,VN008,467.49,14,15,2026-09-01
+P00129,Filter element for Offloading Hose Reel,Offloading Hose Reel,VN008,198.42,60,11,2026-09-01
+P00130,Filter element for Cargo Pump,Cargo Pump,VN003,45.14,21,18,2026-09-01
+P00131,Coupling for Cargo Pump,Cargo Pump,VN003,141.41,60,21,2026-09-01
+P00132,Gasket set for Cargo Pump,Cargo Pump,VN003,184.68,120,7,2026-09-01
+P00133,Relay for Cargo Pump,Cargo Pump,VN003,2625.06,21,0,2026-09-01
+P00134,Sensor for Cargo Pump,Cargo Pump,VN003,3485.22,30,25,2026-09-01
+P00135,Impeller for Cargo Pump,Cargo Pump,VN003,119.92,14,16,2026-09-01
+P00136,Impeller for Cargo Pump,Cargo Pump,VN003,378.69,7,17,2026-09-01
+P00137,Coupling for Cargo Pump,Cargo Pump,VN003,417.95,120,25,2026-09-01
+P00138,Bearing set for Cargo Pump,Cargo Pump,VN003,878.11,7,3,2026-09-01
+P00139,Coupling for Offloading Crane,Offloading Crane,VN011,547.37,14,15,2026-09-01
+P00140,Valve trim for Offloading Crane,Offloading Crane,VN011,440.03,90,15,2026-09-01
+P00141,Gasket set for Offloading Crane,Offloading Crane,VN011,348.33,21,6,2026-09-01
+P00142,Gasket set for Offloading Crane,Offloading Crane,VN011,180.11,7,20,2026-09-01
+P00143,Relay for Fluid Swivel,Fluid Swivel,VN012,232.93,21,22,2026-09-01
+P00144,Filter element for Fluid Swivel,Fluid Swivel,VN009,799.52,7,12,2026-09-01
+P00145,Filter element for Fluid Swivel,Fluid Swivel,VN012,82.65,90,7,2026-09-01
+P00146,Coupling for Fluid Swivel,Fluid Swivel,VN009,437.81,120,8,2026-09-01
+P00147,Gasket set for Chain Stopper,Chain Stopper,VN012,387.7,45,24,2026-09-01
+P00148,Bearing set for Chain Stopper,Chain Stopper,VN012,65.87,45,21,2026-09-01
+P00149,Valve trim for Chain Stopper,Chain Stopper,VN012,650.71,60,12,2026-09-01
+P00150,Bearing set for Chain Stopper,Chain Stopper,VN012,3225.16,7,11,2026-09-01
+P00151,Sensor for Mooring Winch,Mooring Winch,VN011,650.04,90,23,2026-09-01
+P00152,Sensor for Mooring Winch,Mooring Winch,VN011,657.12,45,0,2026-09-01
+P00153,Relay for Mooring Winch,Mooring Winch,VN011,508.02,30,18,2026-09-01
+P00154,Impeller for Mooring Winch,Mooring Winch,VN008,463.34,21,1,2026-09-01
+P00155,Coupling for Mooring Winch,Mooring Winch,VN011,566.0,120,3,2026-09-01
+P00156,Filter element for Mooring Winch,Mooring Winch,VN011,191.71,90,19,2026-09-01
+P00157,Coupling for Fire & Gas Detector,Fire & Gas Detector,VN017,267.96,120,6,2026-09-01
+P00158,Bearing set for Fire & Gas Detector,Fire & Gas Detector,VN004,109.83,30,2,2026-09-01
+P00159,Relay for Fire & Gas Detector,Fire & Gas Detector,VN004,54.79,7,14,2026-09-01
+P00160,Impeller for Fire & Gas Detector,Fire & Gas Detector,VN017,654.76,30,20,2026-09-01
+P00161,Gasket set for Fire & Gas Detector,Fire & Gas Detector,VN017,98.46,90,10,2026-09-01
+P00162,Sensor for Fire & Gas Detector,Fire & Gas Detector,VN004,65.63,60,5,2026-09-01
+P00163,Gasket set for Fire & Gas Detector,Fire & Gas Detector,VN004,181.87,14,11,2026-09-01
+P00164,Impeller for Fire Pump,Fire Pump,VN004,895.64,45,18,2026-09-01
+P00165,Coupling for Fire Pump,Fire Pump,VN004,353.9,7,4,2026-09-01
+P00166,Valve trim for Fire Pump,Fire Pump,VN004,303.36,90,15,2026-09-01
+P00167,Valve trim for Fire Pump,Fire Pump,VN004,564.39,45,2,2026-09-01
+P00168,Gasket set for Lifeboat Davit,Lifeboat Davit,VN004,1458.71,7,8,2026-09-01
+P00169,Impeller for Lifeboat Davit,Lifeboat Davit,VN011,257.61,30,1,2026-09-01
+P00170,Relay for Lifeboat Davit,Lifeboat Davit,VN004,356.28,60,4,2026-09-01
+P00171,Relay for Lifeboat Davit,Lifeboat Davit,VN004,208.75,60,18,2026-09-01
+P00172,Coupling for Lifeboat Davit,Lifeboat Davit,VN011,159.04,21,16,2026-09-01
+P00173,Filter element for Lifeboat Davit,Lifeboat Davit,VN004,328.45,45,7,2026-09-01
+P00174,Bearing set for Lifeboat Davit,Lifeboat Davit,VN004,5260.16,60,19,2026-09-01
+P00175,Impeller for Deluge Valve,Deluge Valve,VN004,302.71,45,10,2026-09-01
+P00176,Sensor for Deluge Valve,Deluge Valve,VN004,787.15,45,25,2026-09-01
+P00177,Bearing set for Deluge Valve,Deluge Valve,VN004,572.27,30,24,2026-09-01
+P00178,Relay for Deluge Valve,Deluge Valve,VN006,136.89,45,7,2026-09-01
+P00179,Relay for Deluge Valve,Deluge Valve,VN004,1060.54,21,4,2026-09-01
+P00180,Gasket set for Deluge Valve,Deluge Valve,VN006,573.96,21,19,2026-09-01
+P00181,Coupling for Deluge Valve,Deluge Valve,VN006,529.99,45,3,2026-09-01

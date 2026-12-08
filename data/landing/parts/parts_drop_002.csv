@@ -1,0 +1,61 @@
+part_no,description,equipment_class,vendor_id,unit_cost_usd,lead_time_days,stock_qty,last_modified
+P00064,Filter element for Crude Heater,Crude Heater,VN015,94.8,21,25,2026-09-08
+P00041,Relay for Switchboard,Switchboard,VN013,132.29,60,1,2026-09-08
+P00027,Fuse set for Turbo Generator,Turbo Generator,VN005,400.56,45,17,2026-09-08
+P00003,Sensor for Gas Compressor,Gas Compressor,VN002,1154.6,14,17,2026-09-08
+P00147,Gasket set for Chain Stopper,Chain Stopper,VN012,364.64,45,24,2026-09-08
+P00115,Gasket set for HVAC Unit,HVAC Unit,VN014,370.64,120,7,2026-09-08
+P00034,Sensor for Transformer,Transformer,VN016,862.82,30,3,2026-09-08
+P00016,Bearing set for Gas Cooler,Gas Cooler,VN015,144.98,14,23,2026-09-08
+P00045,Seal kit for Switchboard,Switchboard,VN016,1043.39,7,8,2026-09-08
+P00030,Impeller for Turbo Generator,Turbo Generator,VN005,480.62,7,14,2026-09-08
+P00123,Seal kit for Offloading Hose Reel,Offloading Hose Reel,VN008,250.49,7,24,2026-09-08
+P00012,Filter element for Gas Cooler,Gas Cooler,VN015,3399.93,45,0,2026-09-08
+P00171,Relay for Lifeboat Davit,Lifeboat Davit,VN004,213.57,60,18,2026-09-08
+P00084,Valve trim for Seawater Filter,Seawater Filter,VN018,6169.98,120,14,2026-09-08
+P00078,Sensor for Process Analyser,Process Analyser,VN017,366.36,30,23,2026-09-08
+P00133,Relay for Cargo Pump,Cargo Pump,VN003,3052.9,21,0,2026-09-08
+P00090,Fuse set for Deaerator,Deaerator,VN020,1959.83,90,14,2026-09-08
+P00050,Seal kit for UPS Unit,UPS Unit,VN016,567.73,90,18,2026-09-08
+P00074,Fuse set for Process Analyser,Process Analyser,VN017,26.57,7,21,2026-09-08
+P00162,Sensor for Fire & Gas Detector,Fire & Gas Detector,VN004,75.57,60,5,2026-09-08
+P00106,Impeller for Air Compressor,Air Compressor,VN001,276.64,60,18,2026-09-08
+P00095,Valve trim for Deaerator,Deaerator,VN020,270.57,21,5,2026-09-08
+P00087,Relay for Seawater Filter,Seawater Filter,VN018,27.81,45,2,2026-09-08
+P00121,Impeller for Watermaker,Watermaker,VN018,174.85,120,4,2026-09-08
+P00150,Bearing set for Chain Stopper,Chain Stopper,VN012,2995.23,7,11,2026-09-08
+P00175,Impeller for Deluge Valve,Deluge Valve,VN004,298.06,45,10,2026-09-08
+P00033,Fuse set for Transformer,Transformer,VN016,1242.15,7,15,2026-09-08
+P00010,Seal kit for Compressor Turbine Driver,Compressor Turbine Driver,VN002,553.11,60,13,2026-09-08
+P00063,Relay for Crude Heater,Crude Heater,VN015,58.87,90,9,2026-09-08
+P00178,Relay for Deluge Valve,Deluge Valve,VN006,133.34,45,7,2026-09-08
+P00011,Sensor for Compressor Turbine Driver,Compressor Turbine Driver,VN002,347.02,21,8,2026-09-08
+P00167,Valve trim for Fire Pump,Fire Pump,VN004,563.45,45,2,2026-09-08
+P00072,Seal kit for Process Analyser,Process Analyser,VN017,3537.94,30,15,2026-09-08
+P00146,Coupling for Fluid Swivel,Fluid Swivel,VN009,484.08,120,8,2026-09-08
+P00111,Relay for HVAC Unit,HVAC Unit,VN014,525.67,120,5,2026-09-08
+P00157,Coupling for Fire & Gas Detector,Fire & Gas Detector,VN017,298.18,120,6,2026-09-08
+P00098,Fuse set for Chiller,Chiller,VN014,262.98,7,17,2026-09-08
+P00017,Seal kit for Gas Cooler,Gas Cooler,VN015,26.5,120,1,2026-09-08
+P00038,Impeller for Switchboard,Switchboard,VN013,681.97,21,0,2026-09-08
+P00058,Filter element for Separator,Separator,VN020,216.44,60,3,2026-09-08
+P00014,Sensor for Gas Cooler,Gas Cooler,VN015,212.14,90,2,2026-09-08
+P00008,Impeller for Compressor Turbine Driver,Compressor Turbine Driver,VN005,784.77,21,4,2026-09-08
+P00037,Filter element for Switchboard,Switchboard,VN016,712.59,60,7,2026-09-08
+P00092,Relay for Deaerator,Deaerator,VN020,356.83,45,24,2026-09-08
+P00028,Valve trim for Turbo Generator,Turbo Generator,VN005,934.48,30,22,2026-09-08
+P00035,Bearing set for Transformer,Transformer,VN016,386.08,90,3,2026-09-08
+P00172,Coupling for Lifeboat Davit,Lifeboat Davit,VN011,152.14,21,16,2026-09-08
+P00053,Gasket set for Crude Transfer Pump,Crude Transfer Pump,VN011,137.44,60,7,2026-09-08
+P00119,Fuse set for Watermaker,Watermaker,VN018,22.43,120,1,2026-09-08
+P00086,Bearing set for Seawater Filter,Seawater Filter,VN018,137.43,7,5,2026-09-08
+P00101,Gasket set for Chiller,Chiller,VN014,175.32,21,11,2026-09-08
+P00138,Bearing set for Cargo Pump,Cargo Pump,VN003,1010.17,7,3,2026-09-08
+P00131,Coupling for Cargo Pump,Cargo Pump,VN003,154.14,60,21,2026-09-08
+P00049,Relay for UPS Unit,UPS Unit,VN016,154.46,14,1,2026-09-08
+P00043,Coupling for Switchboard,Switchboard,VN016,618.32,7,7,2026-09-08
+P00075,Bearing set for Process Analyser,Process Analyser,VN017,32.7,21,0,2026-09-08
+P00044,Bearing set for Switchboard,Switchboard,VN016,87.45,30,9,2026-09-08
+P00081,Filter element for Water Injection Pump,Water Injection Pump,VN003,902.46,120,15,2026-09-08
+P00159,Relay for Fire & Gas Detector,Fire & Gas Detector,VN004,53.09,7,14,2026-09-08
+P00108,Bearing set for Air Compressor,Air Compressor,VN001,174.7,14,5,2026-09-08

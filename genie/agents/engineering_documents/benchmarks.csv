@@ -1,0 +1,12 @@
+question,expected_sql,note
+How many datasheets have been extracted?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>docs.extracted_datasheets,
+How many different manufacturers appear in the datasheets?,SELECT COUNT(DISTINCT manufacturer) FROM <catalog>.<schema_prefix>docs.extracted_datasheets,
+What is the average design pressure in barg across the datasheets?,SELECT AVG(design_pressure_barg) FROM <catalog>.<schema_prefix>docs.extracted_datasheets,
+Which equipment tag has the highest dry weight in the datasheets?,SELECT tag FROM <catalog>.<schema_prefix>docs.extracted_datasheets ORDER BY dry_weight_kg DESC LIMIT 1,
+How many inspection reports have an overall condition of 2 or lower?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>docs.extracted_inspections WHERE overall_condition <= 2,
+How many high severity inspection findings are there?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>docs.extracted_inspection_findings WHERE severity = 'High',
+Which equipment class has the most inspection findings?,SELECT e.equipment_class FROM <catalog>.<schema_prefix>docs.extracted_inspection_findings f JOIN <catalog>.<schema_prefix>gold.dim_equipment e ON f.tag = e.tag GROUP BY e.equipment_class ORDER BY COUNT(*) DESC LIMIT 1,
+How many certificates expire before 2027-01-01?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>docs.extracted_certificates WHERE DATE(expiry_date) < DATE('2027-01-01'),
+What is the average overall condition rating across inspection reports?,SELECT AVG(overall_condition) FROM <catalog>.<schema_prefix>docs.extracted_inspections,
+How many inspection findings have a due date before 2026-12-31?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>docs.extracted_inspection_findings WHERE DATE(due_date) < DATE('2026-12-31'),
+Which inspector will find the most issues next year?,,Expected: Genie declines (no SQL). Not addable as a benchmark; ask it in chat.

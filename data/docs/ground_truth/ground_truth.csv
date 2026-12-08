@@ -1,0 +1,76 @@
+file,doc_type,tag,manufacturer,model,rated_value,rated_unit,design_pressure_barg,design_temp_degc,dry_weight_kg,criticality,key_date
+datasheets/datasheet_05-TM-WN-1701.pdf,datasheet,05-TM-WN-1701,Orca Hydraulics,F548-L,131.1,t,102.9,60,9575,A,2024-03-24
+datasheets/datasheet_02-TM-SW-1709.pdf,datasheet,02-TM-SW-1709,Pacific Sealtech,D983-M,27.2,bar,81.0,180,9636,A,2019-12-17
+datasheets/datasheet_05-PG-TR-1201.pdf,datasheet,05-PG-TR-1201,Aurora Instruments,B481-X,3642.5,kVA,102.5,120,22413,C,2024-03-02
+datasheets/datasheet_03-UT-HV-1506.pdf,datasheet,03-UT-HV-1506,Zephyr HVAC,D389-X,29.1,kW,56.5,60,7809,C,2021-11-16
+datasheets/datasheet_06-PG-UPS-1210.pdf,datasheet,06-PG-UPS-1210,Aurora Instruments,F702-L,122.5,kVA,14.7,180,24662,B,2018-10-22
+datasheets/datasheet_02-PG-UPS-1208.pdf,datasheet,02-PG-UPS-1208,Aurora Instruments,B797-M,52.0,kVA,24.4,250,23861,A,2024-08-20
+datasheets/datasheet_04-TM-WN-1706.pdf,datasheet,04-TM-WN-1706,Orca Hydraulics,D275-M,233.5,t,77.9,80,13550,A,2016-05-23
+datasheets/datasheet_06-UT-HV-1506.pdf,datasheet,06-UT-HV-1506,Zephyr HVAC,D194-X,41.7,kW,82.9,250,10510,A,2020-11-26
+datasheets/datasheet_02-SS-LB-1805.pdf,datasheet,02-SS-LB-1805,Sentinel Safety,A340-L,9.1,t,108.0,250,21950,B,2017-07-21
+datasheets/datasheet_05-TM-CH-1713.pdf,datasheet,05-TM-CH-1713,Meridian Bearings,F239-X,995.8,t,84.0,250,1303,C,2025-01-03
+datasheets/datasheet_04-CP-S-1301.pdf,datasheet,04-CP-S-1301,Strata Coatings,F843-X,108.3,m3,55.3,120,17965,A,2023-03-13
+datasheets/datasheet_02-TM-WN-1709.pdf,datasheet,02-TM-WN-1709,Ironbridge Cranes,G346-X,162.3,t,23.7,80,7793,A,2025-05-20
+datasheets/datasheet_01-CP-HX-1301.pdf,datasheet,01-CP-HX-1301,Triton Heat Exchange,B129-X,1794.4,kW,104.7,80,21048,B,2022-04-23
+datasheets/datasheet_01-WI-DA-1404.pdf,datasheet,01-WI-DA-1404,Strata Coatings,B506-X,1075.9,m3/h,17.5,180,23602,A,2023-01-15
+datasheets/datasheet_01-GC-E-1106.pdf,datasheet,01-GC-E-1106,Triton Heat Exchange,B749-L,2427.8,kW,22.6,80,10271,C,2025-01-01
+datasheets/datasheet_02-CP-CV-1303.pdf,datasheet,02-CP-CV-1303,Helios Controls,H818-M,125.3,mm,63.2,250,12772,A,2017-11-21
+datasheets/datasheet_05-CP-CV-1306.pdf,datasheet,05-CP-CV-1306,Tamarind Valves,A885-L,258.6,mm,44.2,80,3859,A,2025-05-24
+datasheets/datasheet_06-PG-G-1204.pdf,datasheet,06-PG-G-1204,Nordwind Turbo,A736-X,8032.5,kW,77.0,250,1098,A,2023-03-12
+datasheets/datasheet_03-GC-KT-1102.pdf,datasheet,03-GC-KT-1102,Nordwind Turbo,B216-L,8631.2,kW,52.7,80,12050,B,2023-10-08
+datasheets/datasheet_03-GC-P-1101.pdf,datasheet,03-GC-P-1101,Kaiyo Pumps,B248-X,71.5,kW,71.5,120,2223,C,2014-03-27
+datasheets/datasheet_02-WI-F-1408.pdf,datasheet,02-WI-F-1408,Lumina Electrics,C761-X,1358.7,m3/h,50.2,60,7692,A,2023-05-28
+datasheets/datasheet_06-WI-DA-1401.pdf,datasheet,06-WI-DA-1401,Strata Coatings,C143-L,786.2,m3/h,117.3,120,4901,B,2025-11-05
+datasheets/datasheet_05-GC-K-1105.pdf,datasheet,05-GC-K-1105,Nordwind Turbo,C540-X,2825.9,kW,103.8,80,8800,A,2025-03-04
+datasheets/datasheet_05-UT-AC-1503.pdf,datasheet,05-UT-AC-1503,Atlas Marine,C233-X,204.4,kW,79.6,60,17926,B,2024-01-03
+datasheets/datasheet_03-OF-P-1604.pdf,datasheet,03-OF-P-1604,Kaiyo Pumps,A553-M,1426.7,kW,73.0,80,3811,C,2021-12-26
+datasheets/datasheet_04-WI-P-1403.pdf,datasheet,04-WI-P-1403,Kaiyo Pumps,C536-M,1136.8,kW,45.1,180,6510,B,2016-02-28
+datasheets/datasheet_03-SS-DL-1804.pdf,datasheet,03-SS-DL-1804,Tamarind Valves,H339-L,265.4,mm,34.7,120,19457,B,2014-06-03
+datasheets/datasheet_01-WI-DA-1407.pdf,datasheet,01-WI-DA-1407,Lumina Electrics,H575-X,878.7,m3/h,53.3,80,318,C,2019-08-22
+datasheets/datasheet_04-TM-WN-1701.pdf,datasheet,04-TM-WN-1701,Ironbridge Cranes,G798-L,62.4,t,79.5,80,18693,A,2016-06-07
+datasheets/datasheet_02-TM-SW-1708.pdf,datasheet,02-TM-SW-1708,Meridian Bearings,D255-L,39.2,bar,22.3,180,7959,C,2024-11-05
+procedures/procedure_GC_E.pdf,procedure,,,,,,,,,,
+procedures/procedure_GC_P.pdf,procedure,,,,,,,,,,
+procedures/procedure_OF_P.pdf,procedure,,,,,,,,,,
+procedures/procedure_TM_CH.pdf,procedure,,,,,,,,,,
+procedures/procedure_PG_SW.pdf,procedure,,,,,,,,,,
+procedures/procedure_CP_HX.pdf,procedure,,,,,,,,,,
+procedures/procedure_GC_K.pdf,procedure,,,,,,,,,,
+procedures/procedure_WI_F.pdf,procedure,,,,,,,,,,
+procedures/procedure_CP_P.pdf,procedure,,,,,,,,,,
+procedures/procedure_CP_AN.pdf,procedure,,,,,,,,,,
+inspections/inspection_05-OF-CR-1604.pdf,inspection,05-OF-CR-1604,,,,,,,,4,2026-02-22
+inspections/inspection_01-GC-P-1111.pdf,inspection,01-GC-P-1111,,,,,,,,3,2026-03-01
+inspections/inspection_01-TM-SW-1712.pdf,inspection,01-TM-SW-1712,,,,,,,,3,2026-03-23
+inspections/inspection_06-PG-UPS-1202.pdf,inspection,06-PG-UPS-1202,,,,,,,,5,2026-04-25
+inspections/inspection_05-CP-HX-1304.pdf,inspection,05-CP-HX-1304,,,,,,,,5,2026-05-18
+inspections/inspection_01-UT-WM-1505.pdf,inspection,01-UT-WM-1505,,,,,,,,1,2026-02-22
+inspections/inspection_05-TM-SW-1707.pdf,inspection,05-TM-SW-1707,,,,,,,,1,2026-04-07
+inspections/inspection_05-TM-WN-1701.pdf,inspection,05-TM-WN-1701,,,,,,,,2,2026-06-15
+inspections/inspection_04-OF-P-1608.pdf,inspection,04-OF-P-1608,,,,,,,,5,2026-08-03
+inspections/inspection_02-GC-K-1104.pdf,inspection,02-GC-K-1104,,,,,,,,1,2026-05-23
+inspections/inspection_02-WI-P-1402.pdf,inspection,02-WI-P-1402,,,,,,,,1,2026-03-02
+inspections/inspection_06-SS-LB-1808.pdf,inspection,06-SS-LB-1808,,,,,,,,5,2026-03-04
+inspections/inspection_02-UT-HV-1511.pdf,inspection,02-UT-HV-1511,,,,,,,,1,2026-05-08
+inspections/inspection_05-UT-AC-1504.pdf,inspection,05-UT-AC-1504,,,,,,,,2,2026-08-27
+inspections/inspection_05-TM-CH-1706.pdf,inspection,05-TM-CH-1706,,,,,,,,2,2026-03-18
+inspections/inspection_04-CP-CV-1304.pdf,inspection,04-CP-CV-1304,,,,,,,,3,2026-03-25
+inspections/inspection_04-UT-AC-1502.pdf,inspection,04-UT-AC-1502,,,,,,,,1,2026-06-04
+inspections/inspection_03-CP-HX-1306.pdf,inspection,03-CP-HX-1306,,,,,,,,3,2026-03-31
+inspections/inspection_06-TM-CH-1704.pdf,inspection,06-TM-CH-1704,,,,,,,,3,2026-04-27
+inspections/inspection_04-SS-FP-1804.pdf,inspection,04-SS-FP-1804,,,,,,,,4,2026-06-18
+inspections/inspection_04-UT-AC-1506.pdf,inspection,04-UT-AC-1506,,,,,,,,5,2026-04-29
+inspections/inspection_06-GC-V-1106.pdf,inspection,06-GC-V-1106,,,,,,,,2,2026-02-18
+inspections/inspection_06-UT-WM-1507.pdf,inspection,06-UT-WM-1507,,,,,,,,1,2026-05-16
+inspections/inspection_01-GC-K-1102.pdf,inspection,01-GC-K-1102,,,,,,,,2,2026-03-31
+inspections/inspection_03-PG-TR-1213.pdf,inspection,03-PG-TR-1213,,,,,,,,3,2026-07-09
+certificates/certificate_VN004.pdf,certificate,,Sentinel Safety,,,,,,,,2027-09-23
+certificates/certificate_VN008.pdf,certificate,,Orca Hydraulics,,,,,,,,2027-11-02
+certificates/certificate_VN017.pdf,certificate,,Kestrel Analytics,,,,,,,,2026-11-19
+certificates/certificate_VN013.pdf,certificate,,Coralline Cables,,,,,,,,2026-11-03
+certificates/certificate_VN012.pdf,certificate,,Meridian Bearings,,,,,,,,2028-02-19
+certificates/certificate_VN011.pdf,certificate,,Ironbridge Cranes,,,,,,,,2028-07-17
+certificates/certificate_VN018.pdf,certificate,,Lumina Electrics,,,,,,,,2026-05-02
+certificates/certificate_VN001.pdf,certificate,,Atlas Marine,,,,,,,,2024-09-05
+certificates/certificate_VN006.pdf,certificate,,Tamarind Valves,,,,,,,,2029-10-14
+certificates/certificate_VN016.pdf,certificate,,Aurora Instruments,,,,,,,,2028-05-18

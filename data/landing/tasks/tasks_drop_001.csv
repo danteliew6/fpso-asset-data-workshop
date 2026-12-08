@@ -1,0 +1,125 @@
+task_id,equipment_class,task_name,interval_days,discipline,est_hours,last_modified
+T0001,Gas Compressor,Gas Compressor: Visual inspection,30,Inspection,1.9,2026-09-01
+T0002,Gas Compressor,Gas Compressor: Lubrication & condition check,90,Mechanical,2.8,2026-09-01
+T0003,Gas Compressor,Gas Compressor: Functional test,180,Electrical,3.3,2026-09-01
+T0004,Gas Compressor,Gas Compressor: Overhaul / major service,1460,Mechanical,57.7,2026-09-01
+T0005,Compressor Turbine Driver,Compressor Turbine Driver: Visual inspection,30,Operations,1.6,2026-09-01
+T0006,Compressor Turbine Driver,Compressor Turbine Driver: Lubrication & condition check,90,Electrical,2.8,2026-09-01
+T0007,Compressor Turbine Driver,Compressor Turbine Driver: Functional test,180,Electrical,3.9,2026-09-01
+T0008,Compressor Turbine Driver,Compressor Turbine Driver: Overhaul / major service,1460,Mechanical,74.4,2026-09-01
+T0009,Gas Cooler,Gas Cooler: Visual inspection,30,Mechanical,1.2,2026-09-01
+T0010,Gas Cooler,Gas Cooler: Lubrication & condition check,90,Mechanical,3.2,2026-09-01
+T0011,Gas Cooler,Gas Cooler: Functional test,180,Inspection,4.1,2026-09-01
+T0012,Gas Cooler,Gas Cooler: Overhaul / major service,1460,Electrical,63.4,2026-09-01
+T0013,Suction Scrubber,Suction Scrubber: Visual inspection,30,Mechanical,1.8,2026-09-01
+T0014,Suction Scrubber,Suction Scrubber: Lubrication & condition check,90,Instrumentation,3.9,2026-09-01
+T0015,Suction Scrubber,Suction Scrubber: Functional test,180,Instrumentation,3.7,2026-09-01
+T0016,Suction Scrubber,Suction Scrubber: Overhaul / major service,1460,Electrical,55.8,2026-09-01
+T0017,Lube Oil Pump,Lube Oil Pump: Visual inspection,30,Inspection,1.2,2026-09-01
+T0018,Lube Oil Pump,Lube Oil Pump: Lubrication & condition check,90,Operations,2.7,2026-09-01
+T0019,Lube Oil Pump,Lube Oil Pump: Functional test,180,Operations,5.0,2026-09-01
+T0020,Lube Oil Pump,Lube Oil Pump: Overhaul / major service,1460,Mechanical,62.3,2026-09-01
+T0021,Turbo Generator,Turbo Generator: Visual inspection,30,Operations,1.4,2026-09-01
+T0022,Turbo Generator,Turbo Generator: Lubrication & condition check,90,Operations,2.6,2026-09-01
+T0023,Turbo Generator,Turbo Generator: Functional test,180,Instrumentation,3.7,2026-09-01
+T0024,Turbo Generator,Turbo Generator: Overhaul / major service,1460,Mechanical,52.4,2026-09-01
+T0025,Transformer,Transformer: Visual inspection,30,Inspection,1.9,2026-09-01
+T0026,Transformer,Transformer: Lubrication & condition check,90,Operations,3.4,2026-09-01
+T0027,Transformer,Transformer: Functional test,180,Operations,4.7,2026-09-01
+T0028,Transformer,Transformer: Overhaul / major service,1460,Electrical,77.6,2026-09-01
+T0029,Switchboard,Switchboard: Visual inspection,30,Operations,1.6,2026-09-01
+T0030,Switchboard,Switchboard: Lubrication & condition check,90,Electrical,3.7,2026-09-01
+T0031,Switchboard,Switchboard: Functional test,180,Operations,3.3,2026-09-01
+T0032,Switchboard,Switchboard: Overhaul / major service,1460,Electrical,62.4,2026-09-01
+T0033,UPS Unit,UPS Unit: Visual inspection,30,Electrical,1.8,2026-09-01
+T0034,UPS Unit,UPS Unit: Lubrication & condition check,90,Mechanical,2.8,2026-09-01
+T0035,UPS Unit,UPS Unit: Functional test,180,Inspection,4.6,2026-09-01
+T0036,UPS Unit,UPS Unit: Overhaul / major service,1460,Electrical,59.3,2026-09-01
+T0037,Crude Transfer Pump,Crude Transfer Pump: Visual inspection,30,Mechanical,1.8,2026-09-01
+T0038,Crude Transfer Pump,Crude Transfer Pump: Lubrication & condition check,90,Operations,3.2,2026-09-01
+T0039,Crude Transfer Pump,Crude Transfer Pump: Functional test,180,Inspection,4.6,2026-09-01
+T0040,Crude Transfer Pump,Crude Transfer Pump: Overhaul / major service,1460,Mechanical,56.0,2026-09-01
+T0041,Separator,Separator: Visual inspection,30,Electrical,1.8,2026-09-01
+T0042,Separator,Separator: Lubrication & condition check,90,Electrical,3.3,2026-09-01
+T0043,Separator,Separator: Functional test,180,Electrical,4.2,2026-09-01
+T0044,Separator,Separator: Overhaul / major service,1460,Mechanical,65.0,2026-09-01
+T0045,Crude Heater,Crude Heater: Visual inspection,30,Mechanical,1.3,2026-09-01
+T0046,Crude Heater,Crude Heater: Lubrication & condition check,90,Mechanical,3.9,2026-09-01
+T0047,Crude Heater,Crude Heater: Functional test,180,Operations,4.2,2026-09-01
+T0048,Crude Heater,Crude Heater: Overhaul / major service,1460,Electrical,75.6,2026-09-01
+T0049,Control Valve,Control Valve: Visual inspection,30,Electrical,1.9,2026-09-01
+T0050,Control Valve,Control Valve: Lubrication & condition check,90,Operations,2.7,2026-09-01
+T0051,Control Valve,Control Valve: Functional test,180,Electrical,4.2,2026-09-01
+T0052,Control Valve,Control Valve: Overhaul / major service,1460,Mechanical,69.4,2026-09-01
+T0053,Process Analyser,Process Analyser: Visual inspection,30,Operations,1.9,2026-09-01
+T0054,Process Analyser,Process Analyser: Lubrication & condition check,90,Electrical,2.6,2026-09-01
+T0055,Process Analyser,Process Analyser: Functional test,180,Mechanical,4.8,2026-09-01
+T0056,Process Analyser,Process Analyser: Overhaul / major service,1460,Mechanical,53.6,2026-09-01
+T0057,Water Injection Pump,Water Injection Pump: Visual inspection,30,Electrical,1.9,2026-09-01
+T0058,Water Injection Pump,Water Injection Pump: Lubrication & condition check,90,Mechanical,2.5,2026-09-01
+T0059,Water Injection Pump,Water Injection Pump: Functional test,180,Operations,4.0,2026-09-01
+T0060,Water Injection Pump,Water Injection Pump: Overhaul / major service,1460,Electrical,59.4,2026-09-01
+T0061,Seawater Filter,Seawater Filter: Visual inspection,30,Mechanical,1.9,2026-09-01
+T0062,Seawater Filter,Seawater Filter: Lubrication & condition check,90,Operations,3.7,2026-09-01
+T0063,Seawater Filter,Seawater Filter: Functional test,180,Operations,4.5,2026-09-01
+T0064,Seawater Filter,Seawater Filter: Overhaul / major service,1460,Electrical,69.4,2026-09-01
+T0065,Deaerator,Deaerator: Visual inspection,30,Mechanical,1.2,2026-09-01
+T0066,Deaerator,Deaerator: Lubrication & condition check,90,Mechanical,3.6,2026-09-01
+T0067,Deaerator,Deaerator: Functional test,180,Electrical,3.9,2026-09-01
+T0068,Deaerator,Deaerator: Overhaul / major service,1460,Mechanical,56.7,2026-09-01
+T0069,Chiller,Chiller: Visual inspection,30,Electrical,1.9,2026-09-01
+T0070,Chiller,Chiller: Lubrication & condition check,90,Instrumentation,3.8,2026-09-01
+T0071,Chiller,Chiller: Functional test,180,Electrical,4.5,2026-09-01
+T0072,Chiller,Chiller: Overhaul / major service,1460,Mechanical,65.7,2026-09-01
+T0073,Air Compressor,Air Compressor: Visual inspection,30,Mechanical,1.8,2026-09-01
+T0074,Air Compressor,Air Compressor: Lubrication & condition check,90,Instrumentation,3.0,2026-09-01
+T0075,Air Compressor,Air Compressor: Functional test,180,Operations,4.5,2026-09-01
+T0076,Air Compressor,Air Compressor: Overhaul / major service,1460,Mechanical,57.4,2026-09-01
+T0077,HVAC Unit,HVAC Unit: Visual inspection,30,Inspection,1.8,2026-09-01
+T0078,HVAC Unit,HVAC Unit: Lubrication & condition check,90,Operations,2.9,2026-09-01
+T0079,HVAC Unit,HVAC Unit: Functional test,180,Mechanical,3.3,2026-09-01
+T0080,HVAC Unit,HVAC Unit: Overhaul / major service,1460,Mechanical,70.0,2026-09-01
+T0081,Watermaker,Watermaker: Visual inspection,30,Mechanical,1.5,2026-09-01
+T0082,Watermaker,Watermaker: Lubrication & condition check,90,Inspection,3.8,2026-09-01
+T0083,Watermaker,Watermaker: Functional test,180,Mechanical,3.9,2026-09-01
+T0084,Watermaker,Watermaker: Overhaul / major service,1460,Electrical,76.3,2026-09-01
+T0085,Offloading Hose Reel,Offloading Hose Reel: Visual inspection,30,Operations,1.5,2026-09-01
+T0086,Offloading Hose Reel,Offloading Hose Reel: Lubrication & condition check,90,Mechanical,2.9,2026-09-01
+T0087,Offloading Hose Reel,Offloading Hose Reel: Functional test,180,Mechanical,4.1,2026-09-01
+T0088,Offloading Hose Reel,Offloading Hose Reel: Overhaul / major service,1460,Electrical,60.7,2026-09-01
+T0089,Cargo Pump,Cargo Pump: Visual inspection,30,Mechanical,1.3,2026-09-01
+T0090,Cargo Pump,Cargo Pump: Lubrication & condition check,90,Inspection,3.8,2026-09-01
+T0091,Cargo Pump,Cargo Pump: Functional test,180,Instrumentation,4.9,2026-09-01
+T0092,Cargo Pump,Cargo Pump: Overhaul / major service,1460,Mechanical,69.1,2026-09-01
+T0093,Offloading Crane,Offloading Crane: Visual inspection,30,Electrical,1.9,2026-09-01
+T0094,Offloading Crane,Offloading Crane: Lubrication & condition check,90,Mechanical,3.6,2026-09-01
+T0095,Offloading Crane,Offloading Crane: Functional test,180,Operations,3.8,2026-09-01
+T0096,Offloading Crane,Offloading Crane: Overhaul / major service,1460,Electrical,66.4,2026-09-01
+T0097,Fluid Swivel,Fluid Swivel: Visual inspection,30,Operations,1.4,2026-09-01
+T0098,Fluid Swivel,Fluid Swivel: Lubrication & condition check,90,Operations,3.1,2026-09-01
+T0099,Fluid Swivel,Fluid Swivel: Functional test,180,Operations,4.4,2026-09-01
+T0100,Fluid Swivel,Fluid Swivel: Overhaul / major service,1460,Electrical,71.2,2026-09-01
+T0101,Chain Stopper,Chain Stopper: Visual inspection,30,Electrical,1.5,2026-09-01
+T0102,Chain Stopper,Chain Stopper: Lubrication & condition check,90,Operations,2.7,2026-09-01
+T0103,Chain Stopper,Chain Stopper: Functional test,180,Operations,3.5,2026-09-01
+T0104,Chain Stopper,Chain Stopper: Overhaul / major service,1460,Electrical,52.8,2026-09-01
+T0105,Mooring Winch,Mooring Winch: Visual inspection,30,Operations,1.5,2026-09-01
+T0106,Mooring Winch,Mooring Winch: Lubrication & condition check,90,Mechanical,3.2,2026-09-01
+T0107,Mooring Winch,Mooring Winch: Functional test,180,Operations,4.1,2026-09-01
+T0108,Mooring Winch,Mooring Winch: Overhaul / major service,1460,Mechanical,62.2,2026-09-01
+T0109,Fire & Gas Detector,Fire & Gas Detector: Visual inspection,30,Inspection,1.8,2026-09-01
+T0110,Fire & Gas Detector,Fire & Gas Detector: Lubrication & condition check,90,Mechanical,2.9,2026-09-01
+T0111,Fire & Gas Detector,Fire & Gas Detector: Functional test,180,Instrumentation,4.8,2026-09-01
+T0112,Fire & Gas Detector,Fire & Gas Detector: Overhaul / major service,1460,Electrical,53.4,2026-09-01
+T0113,Fire Pump,Fire Pump: Visual inspection,30,Inspection,1.8,2026-09-01
+T0114,Fire Pump,Fire Pump: Lubrication & condition check,90,Operations,3.1,2026-09-01
+T0115,Fire Pump,Fire Pump: Functional test,180,Inspection,3.2,2026-09-01
+T0116,Fire Pump,Fire Pump: Overhaul / major service,1460,Mechanical,51.8,2026-09-01
+T0117,Lifeboat Davit,Lifeboat Davit: Visual inspection,30,Mechanical,1.3,2026-09-01
+T0118,Lifeboat Davit,Lifeboat Davit: Lubrication & condition check,90,Instrumentation,3.1,2026-09-01
+T0119,Lifeboat Davit,Lifeboat Davit: Functional test,180,Operations,4.4,2026-09-01
+T0120,Lifeboat Davit,Lifeboat Davit: Overhaul / major service,1460,Mechanical,59.4,2026-09-01
+T0121,Deluge Valve,Deluge Valve: Visual inspection,30,Instrumentation,1.9,2026-09-01
+T0122,Deluge Valve,Deluge Valve: Lubrication & condition check,90,Operations,3.7,2026-09-01
+T0123,Deluge Valve,Deluge Valve: Functional test,180,Operations,3.9,2026-09-01
+T0124,Deluge Valve,Deluge Valve: Overhaul / major service,1460,Mechanical,76.2,2026-09-01

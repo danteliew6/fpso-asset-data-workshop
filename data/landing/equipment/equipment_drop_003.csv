@@ -1,0 +1,46 @@
+equipment_id,tag,description,equipment_class,vessel_id,system_code,system_name,parent_equipment_id,vendor_id,model,criticality,install_date,status,rated_value,rated_unit,last_modified,is_deleted
+EQ00340,02-PG-TR-1202,Transformer 1202,Transformer,V02,PG,Power Generation,,VN016,A537-M,A,2016-11-21,Standby,1398.5,kVA,2026-09-15,N
+EQ00738,03-WI-DA-1411,Deaerator 1411 (rev),Deaerator,V03,WI,Water Injection,,VN020,E504-X,B,2023-09-02,Out of Service,461.4,m3/h,2026-09-15,N
+EQ00571,02-SS-FD-1804,Fire & Gas Detector 1804,Fire & Gas Detector,V02,SS,Safety Systems,,VN004,H612-M,C,2023-08-24,In Service,,n/a,2026-09-15,N
+EQ01537,06-UT-AC-1501,Air Compressor 1501 (rev),Air Compressor,V06,UT,Utilities,EQ01516,VN001,F840-M,B,2019-03-08,In Service,101.6,kW,2026-09-15,N
+EQ00619,03-GC-K-1107,Gas Compressor 1107 (rev),Gas Compressor,V03,GC,Gas Compression,,VN001,A493-X,C,2022-08-04,Out of Service,5747.1,kW,2026-09-15,N
+EQ01015,04-UT-CH-1509,Chiller 1509 (rev),Chiller,V04,UT,Utilities,,VN014,A701-L,B,2020-01-10,In Service,221.2,kW,2026-09-15,N
+EQ00297,02-GC-E-1101,Gas Cooler 1101 (rev),Gas Cooler,V02,GC,Gas Compression,EQ00290,VN015,A908-L,B,2019-11-23,In Service,2417.8,kW,2026-09-15,N
+EQ00537,02-TM-WN-1709,Mooring Winch 1709,Mooring Winch,V02,TM,Turret & Mooring,,VN011,G346-X,A,2025-05-20,In Service,162.3,t,2026-09-15,N
+EQ00256,01-SS-DL-1802,Deluge Valve 1802,Deluge Valve,V01,SS,Safety Systems,,VN004,H689-M,B,2021-05-27,In Service,160.3,mm,2026-09-15,N
+EQ01263,05-UT-CH-1508,Chiller 1508 (rev),Chiller,V05,UT,Utilities,,VN014,B312-X,C,2025-06-10,In Service,700.7,kW,2026-09-15,N
+EQ00200,01-OF-H-1606,Offloading Hose Reel 1606,Offloading Hose Reel,V01,OF,Offloading,,VN008,E240-M,B,2020-10-08,In Service,110.2,m,2026-09-15,N
+EQ00879,04-GC-E-1103,Gas Cooler 1103,Gas Cooler,V04,GC,Gas Compression,,VN015,D520-L,A,2012-08-04,Standby,2478.1,kW,2026-09-15,N
+EQ00652,03-PG-TR-1210,Transformer 1210,Transformer,V03,PG,Power Generation,,VN016,F461-L,B,2025-07-09,In Service,785.2,kVA,2026-09-15,N
+EQ01332,05-TM-CH-1709,Chain Stopper 1709,Chain Stopper,V05,TM,Turret & Mooring,,VN012,F532-L,C,2024-10-24,In Service,1023.6,t,2026-09-15,N
+EQ00065,01-PG-TR-1207,Transformer 1207,Transformer,V01,PG,Power Generation,EQ00040,VN016,H666-X,A,2021-12-18,Standby,2083.1,kVA,2026-09-15,N
+EQ00396,02-CP-P-1308,Crude Transfer Pump 1308,Crude Transfer Pump,V02,CP,Crude Processing,EQ00366,VN003,A449-L,C,2017-05-18,In Service,184.0,kW,2026-09-15,N
+EQ01428,06-PG-SW-1204,Switchboard 1204,Switchboard,V06,PG,Power Generation,,VN016,A821-M,A,2019-12-03,Under Maintenance,1.6,kV,2026-09-15,N
+EQ00593,02-SS-LB-1806,Lifeboat Davit 1806 (rev),Lifeboat Davit,V02,SS,Safety Systems,,VN011,E786-M,A,2022-02-21,In Service,3.4,t,2026-09-15,N
+EQ00561,02-SS-LB-1801,Lifeboat Davit 1801,Lifeboat Davit,V02,SS,Safety Systems,,VN004,E638-X,B,2022-06-05,Out of Service,7.0,t,2026-09-15,N
+EQ00058,01-PG-TR-1206,Transformer 1206 (rev),Transformer,V01,PG,Power Generation,,VN016,B915-X,B,2019-06-18,In Service,3476.8,kVA,2026-09-15,N
+EQ01614,06-SS-DL-1806,Deluge Valve 1806,Deluge Valve,V06,SS,Safety Systems,,VN006,B374-X,C,2021-05-23,In Service,139.8,mm,2026-09-15,N
+EQ01162,05-PG-TR-1206,Transformer 1206 (rev),Transformer,V05,PG,Power Generation,,VN016,A270-M,A,2023-09-23,In Service,3842.8,kVA,2026-09-15,N
+EQ00853,03-SS-FD-1805,Fire & Gas Detector 1805 (rev),Fire & Gas Detector,V03,SS,Safety Systems,,VN004,G333-M,B,2021-04-16,In Service,,n/a,2026-09-15,N
+EQ00824,03-TM-WN-1703,Mooring Winch 1703 (rev),Mooring Winch,V03,TM,Turret & Mooring,EQ00815,VN011,H882-M,B,2017-10-04,In Service,293.6,t,2026-09-15,N
+EQ00130,01-WI-F-1405,Seawater Filter 1405,Seawater Filter,V01,WI,Water Injection,,VN018,A609-X,B,2021-03-13,Under Maintenance,1114.8,m3/h,2026-09-15,N
+EQ00963,04-WI-F-1404,Seawater Filter 1404 (rev),Seawater Filter,V04,WI,Water Injection,,VN018,C432-L,B,2020-12-27,In Service,370.8,m3/h,2026-09-15,N
+EQ01548,06-OF-CR-1601,Offloading Crane 1601 (rev),Offloading Crane,V06,OF,Offloading,,VN011,A621-M,B,2022-06-01,In Service,19.1,t,2026-09-15,N
+EQ01517,06-UT-WM-1501,Watermaker 1501 (rev),Watermaker,V06,UT,Utilities,EQ01516,VN018,H650-L,B,2025-10-03,In Service,42.4,m3/d,2026-09-15,N
+EQ00992,04-UT-AC-1503,Air Compressor 1503,Air Compressor,V04,UT,Utilities,,VN001,B121-M,B,2012-05-04,In Service,225.0,kW,2026-09-15,N
+EQ01531,06-UT-CH-1503,Chiller 1503 (rev),Chiller,V06,UT,Utilities,,VN014,H534-M,B,2025-06-08,In Service,393.3,kW,2026-09-15,N
+EQ01655,04-UT-CH-3554,Chiller 3554,Chiller,V04,UT,Utilities,,VN014,N448-M,C,2026-08-25,In Service,742.9,kW,2026-09-15,N
+EQ01656,01-PG-G-3555,Turbo Generator 3555,Turbo Generator,V01,PG,Power Generation,,VN005,N839-M,B,2026-09-03,In Service,5230.3,kW,2026-09-15,N
+EQ01657,06-SS-LB-3556,Lifeboat Davit 3556,Lifeboat Davit,V06,SS,Safety Systems,,VN011,N813-M,C,2026-07-20,In Service,8.9,t,2026-09-15,N
+EQ01658,03-PG-G-3557,Turbo Generator 3557,Turbo Generator,V03,PG,Power Generation,,VN002,N180-M,A,2026-07-30,In Service,5299.2,kW,2026-09-15,N
+EQ01659,05-TM-SW-3558,Fluid Swivel 3558,Fluid Swivel,V05,TM,Turret & Mooring,,VN012,N421-M,A,2026-07-31,In Service,35.9,bar,2026-09-15,N
+EQ01660,01-UT-HV-3559,HVAC Unit 3559,HVAC Unit,V01,UT,Utilities,,VN014,N713-M,A,2026-08-14,In Service,10.8,kW,2026-09-15,N
+EQ01661,01-UT-AC-3560,Air Compressor 3560,Air Compressor,V01,UT,Utilities,,VN001,N643-M,C,2026-08-29,In Service,69.4,kW,2026-09-15,N
+EQ01662,03-TM-CH-3561,Chain Stopper 3561,Chain Stopper,V03,TM,Turret & Mooring,,VN012,N904-M,C,2026-07-21,In Service,889.7,t,2026-09-15,N
+EQ01663,04-TM-CH-3562,Chain Stopper 3562,Chain Stopper,V04,TM,Turret & Mooring,,VN012,N151-M,A,2026-08-18,In Service,683.5,t,2026-09-15,N
+EQ01664,01-UT-HV-3563,HVAC Unit 3563,HVAC Unit,V01,UT,Utilities,,VN014,N985-M,B,2026-07-28,In Service,58.7,kW,2026-09-15,N
+EQ01101,04-SS-FP-1804,Fire Pump 1804,Fire Pump,V04,SS,Safety Systems,,VN003,E238-L,B,2022-05-10,Decommissioned,373.0,kW,2026-09-15,Y
+EQ00060,01-PG-UPS-1207,UPS Unit 1207,UPS Unit,V01,PG,Power Generation,EQ00040,VN016,G280-X,B,2024-11-09,Decommissioned,159.4,kVA,2026-09-15,Y
+EQ01170,05-PG-SW-1208,Switchboard 1208,Switchboard,V05,PG,Power Generation,EQ01139,VN016,F391-M,A,2024-05-16,Decommissioned,3.4,kV,2026-09-15,Y
+EQ00923,04-PG-TR-1207,Transformer 1207,Transformer,V04,PG,Power Generation,,VN016,F532-X,B,2012-06-25,Decommissioned,2259.8,kVA,2026-09-15,Y
+EQ01603,06-SS-DL-1801,Deluge Valve 1801,Deluge Valve,V06,SS,Safety Systems,EQ01598,VN004,D944-X,A,2021-03-13,Decommissioned,170.5,mm,2026-09-15,Y

@@ -1,0 +1,4 @@
+Which parts have the longest lead time and no stock?
+What is the total value of stock on hand?
+Which vendors are not approved?
+Which vendor category has the highest average unit cost?

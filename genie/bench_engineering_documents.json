@@ -1,0 +1,47 @@
+[
+ {
+  "q": "How many datasheets have been extracted?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.docs.extracted_datasheets"
+ },
+ {
+  "q": "How many different manufacturers appear in the datasheets?",
+  "sql": "SELECT COUNT(DISTINCT manufacturer) FROM fleet_workshop.docs.extracted_datasheets"
+ },
+ {
+  "q": "What is the average design pressure in barg across the datasheets?",
+  "sql": "SELECT AVG(design_pressure_barg) FROM fleet_workshop.docs.extracted_datasheets"
+ },
+ {
+  "q": "Which equipment tag has the highest dry weight in the datasheets?",
+  "sql": "SELECT tag FROM fleet_workshop.docs.extracted_datasheets ORDER BY dry_weight_kg DESC LIMIT 1"
+ },
+ {
+  "q": "How many inspection reports have an overall condition of 2 or lower?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.docs.extracted_inspections WHERE overall_condition <= 2"
+ },
+ {
+  "q": "How many high severity inspection findings are there?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.docs.extracted_inspection_findings WHERE severity = 'High'"
+ },
+ {
+  "q": "Which equipment class has the most inspection findings?",
+  "sql": "SELECT e.equipment_class FROM fleet_workshop.docs.extracted_inspection_findings f JOIN fleet_workshop.gold.dim_equipment e ON f.tag = e.tag GROUP BY e.equipment_class ORDER BY COUNT(*) DESC LIMIT 1"
+ },
+ {
+  "q": "How many certificates expire before 2027-01-01?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.docs.extracted_certificates WHERE DATE(expiry_date) < DATE('2027-01-01')"
+ },
+ {
+  "q": "What is the average overall condition rating across inspection reports?",
+  "sql": "SELECT AVG(overall_condition) FROM fleet_workshop.docs.extracted_inspections"
+ },
+ {
+  "q": "How many inspection findings have a due date before 2026-12-31?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.docs.extracted_inspection_findings WHERE DATE(due_date) < DATE('2026-12-31')"
+ },
+ {
+  "q": "Which inspector will find the most issues next year?",
+  "sql": "",
+  "decline": true
+ }
+]

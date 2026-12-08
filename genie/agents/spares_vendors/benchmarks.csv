@@ -1,0 +1,12 @@
+question,expected_sql,note
+How many parts are in the catalogue?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_part,
+How many parts are out of stock?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_part WHERE stock_qty = 0,
+What are the 5 most expensive parts by unit cost?,SELECT part_no FROM <catalog>.<schema_prefix>gold.dim_part ORDER BY unit_cost_usd DESC LIMIT 5,
+What is the average lead time in days by vendor country?,"SELECT v.country, AVG(p.lead_time_days) FROM <catalog>.<schema_prefix>gold.dim_part p JOIN <catalog>.<schema_prefix>gold.dim_vendor v USING (vendor_id) GROUP BY v.country",
+How many vendors are not approved?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_vendor WHERE NOT approved_flag,
+Which vendor supplies the most parts?,SELECT v.vendor_name FROM <catalog>.<schema_prefix>gold.dim_part p JOIN <catalog>.<schema_prefix>gold.dim_vendor v USING (vendor_id) GROUP BY v.vendor_name ORDER BY COUNT(*) DESC LIMIT 1,
+What is the total value of stock on hand in USD?,SELECT SUM(unit_cost_usd * stock_qty) FROM <catalog>.<schema_prefix>gold.dim_part,
+What is the average unit cost of parts from approved vendors only?,SELECT AVG(p.unit_cost_usd) FROM <catalog>.<schema_prefix>gold.dim_part p JOIN <catalog>.<schema_prefix>gold.dim_vendor v USING (vendor_id) WHERE v.approved_flag,
+How many parts have a lead time of 60 days or more and fewer than 5 units in stock?,SELECT COUNT(*) FROM <catalog>.<schema_prefix>gold.dim_part WHERE lead_time_days >= 60 AND stock_qty < 5,
+Which vendor category has the highest average part unit cost?,SELECT v.category FROM <catalog>.<schema_prefix>gold.dim_part p JOIN <catalog>.<schema_prefix>gold.dim_vendor v USING (vendor_id) GROUP BY v.category ORDER BY AVG(p.unit_cost_usd) DESC LIMIT 1,
+What will our spare parts spend be next quarter?,,Expected: Genie declines (no SQL). Not addable as a benchmark; ask it in chat.

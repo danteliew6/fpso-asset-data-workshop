@@ -1,0 +1,123 @@
+{
+ "title": "Engineering Documents",
+ "description": "Structured facts extracted by AI from engineering PDFs: equipment datasheets, inspection reports and vendor certificates. Workshop data is synthetic.",
+ "tables": [
+  {
+   "name": "docs.extracted_datasheets",
+   "description": "One row per equipment datasheet PDF: tag, manufacturer, model, rated value and unit, design pressure (barg), design temperature (degC), dry weight (kg), criticality, install date. min_confidence is the lowest field confidence score from the extraction.",
+   "exclude_columns": [
+    "raw_result",
+    "error_message",
+    "extracted_at"
+   ]
+  },
+  {
+   "name": "docs.extracted_inspections",
+   "description": "One row per inspection report PDF: report number, equipment tag, vessel id, inspection date, inspector, overall condition (1 = poor, 5 = good).",
+   "exclude_columns": [
+    "raw_result",
+    "findings",
+    "error_message",
+    "extracted_at"
+   ]
+  },
+  {
+   "name": "docs.extracted_inspection_findings",
+   "description": "One row per finding in an inspection report: tag, inspection date, finding, severity (Low, Medium, High), recommended action, due date."
+  },
+  {
+   "name": "docs.extracted_certificates",
+   "description": "One row per vendor certificate of conformity: certificate number, issued_to vendor, standard, issue and expiry dates, issuing body.",
+   "exclude_columns": [
+    "error_message",
+    "extracted_at"
+   ]
+  },
+  {
+   "name": "gold.dim_equipment",
+   "description": "Equipment register (join on tag to link documents to the register, vessel and equipment class)"
+  }
+ ],
+ "metric_views": [],
+ "instructions": [
+  "You answer questions about engineering documents that were parsed and extracted by AI into tables: equipment datasheets, inspection reports and findings, and vendor certificates (fictional workshop data).",
+  "Dates in the docs tables are text in ISO format (yyyy-mm-dd): cast with DATE() before comparing. Link documents to equipment through the tag column (dim_equipment.tag). Link certificates to vendors by name (issued_to = vendor_name).",
+  "Definitions: overall_condition is 1 (poor) to 5 (good); 'poor condition' = 1 or 2. Severity values are Low, Medium, High. Rated value units are in rated_unit. min_confidence is the lowest extraction confidence for the document: treat low values as 'needs review', not as proof the data is wrong.",
+  "Never use raw_result or other variant columns. For 'which' or 'top N' questions return names with the measure, ordered descending, limited to exactly N rows; break ties alphabetically and mention the tie. Work orders, cost and downtime are NOT in this agent: say so and suggest the Fleet Maintenance agent. Do not forecast."
+ ],
+ "example_sqls": [
+  {
+   "q": "Inspection findings by severity",
+   "sql": "SELECT severity, COUNT(*) AS findings FROM {C}.{P}docs.extracted_inspection_findings GROUP BY severity ORDER BY findings DESC"
+  },
+  {
+   "q": "Certificates expiring before a date",
+   "sql": "SELECT certificate_no, issued_to, expiry_date FROM {C}.{P}docs.extracted_certificates WHERE DATE(expiry_date) < DATE('2027-01-01') ORDER BY expiry_date"
+  }
+ ],
+ "join_specs": [
+  {
+   "left": "docs.extracted_datasheets",
+   "right": "gold.dim_equipment",
+   "on": "tag"
+  },
+  {
+   "left": "docs.extracted_inspection_findings",
+   "right": "gold.dim_equipment",
+   "on": "tag"
+  }
+ ],
+ "sample_questions": [
+  "Which datasheets list the highest design pressure?",
+  "How many inspection findings are high severity?",
+  "Which vendor certificates expire this year?",
+  "Which equipment has the poorest inspection condition?"
+ ],
+ "benchmarks": [
+  {
+   "q": "How many datasheets have been extracted?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}docs.extracted_datasheets"
+  },
+  {
+   "q": "How many different manufacturers appear in the datasheets?",
+   "sql": "SELECT COUNT(DISTINCT manufacturer) FROM {C}.{P}docs.extracted_datasheets"
+  },
+  {
+   "q": "What is the average design pressure in barg across the datasheets?",
+   "sql": "SELECT AVG(design_pressure_barg) FROM {C}.{P}docs.extracted_datasheets"
+  },
+  {
+   "q": "Which equipment tag has the highest dry weight in the datasheets?",
+   "sql": "SELECT tag FROM {C}.{P}docs.extracted_datasheets ORDER BY dry_weight_kg DESC LIMIT 1"
+  },
+  {
+   "q": "How many inspection reports have an overall condition of 2 or lower?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}docs.extracted_inspections WHERE overall_condition <= 2"
+  },
+  {
+   "q": "How many high severity inspection findings are there?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}docs.extracted_inspection_findings WHERE severity = 'High'"
+  },
+  {
+   "q": "Which equipment class has the most inspection findings?",
+   "sql": "SELECT e.equipment_class FROM {C}.{P}docs.extracted_inspection_findings f JOIN {C}.{P}gold.dim_equipment e ON f.tag = e.tag GROUP BY e.equipment_class ORDER BY COUNT(*) DESC LIMIT 1"
+  },
+  {
+   "q": "How many certificates expire before 2027-01-01?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}docs.extracted_certificates WHERE DATE(expiry_date) < DATE('2027-01-01')"
+  },
+  {
+   "q": "What is the average overall condition rating across inspection reports?",
+   "sql": "SELECT AVG(overall_condition) FROM {C}.{P}docs.extracted_inspections"
+  },
+  {
+   "q": "How many inspection findings have a due date before 2026-12-31?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}docs.extracted_inspection_findings WHERE DATE(due_date) < DATE('2026-12-31')"
+  },
+  {
+   "q": "Which inspector will find the most issues next year?",
+   "sql": null,
+   "decline": true
+  }
+ ]
+}

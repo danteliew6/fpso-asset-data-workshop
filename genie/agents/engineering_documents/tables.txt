@@ -1,0 +1,12 @@
+# Engineering Documents: add these under Configure > Data (Add tables / metric views)
+# Replace <catalog> and <schema_prefix> (use an empty prefix for shared schemas)
+
+<catalog>.<schema_prefix>docs.extracted_datasheets    [table]  One row per equipment datasheet PDF: tag, manufacturer, model, rated value and unit, design pressure (barg), design temperature (degC), dry weight (kg), criticality, install date. min_confidence is the lowest field confidence score from the extraction.  (hide columns: raw_result, error_message, extracted_at)
+<catalog>.<schema_prefix>docs.extracted_inspections    [table]  One row per inspection report PDF: report number, equipment tag, vessel id, inspection date, inspector, overall condition (1 = poor, 5 = good).  (hide columns: raw_result, findings, error_message, extracted_at)
+<catalog>.<schema_prefix>docs.extracted_inspection_findings    [table]  One row per finding in an inspection report: tag, inspection date, finding, severity (Low, Medium, High), recommended action, due date.
+<catalog>.<schema_prefix>docs.extracted_certificates    [table]  One row per vendor certificate of conformity: certificate number, issued_to vendor, standard, issue and expiry dates, issuing body.  (hide columns: error_message, extracted_at)
+<catalog>.<schema_prefix>gold.dim_equipment    [table]  Equipment register (join on tag to link documents to the register, vessel and equipment class)
+
+# Joins (Configure > Data > table > Join relationships, many-to-one)
+<catalog>.<schema_prefix>docs.extracted_datasheets.tag = <catalog>.<schema_prefix>gold.dim_equipment.tag
+<catalog>.<schema_prefix>docs.extracted_inspection_findings.tag = <catalog>.<schema_prefix>gold.dim_equipment.tag

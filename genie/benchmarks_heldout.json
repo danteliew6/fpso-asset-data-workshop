@@ -1,0 +1,26 @@
+[
+ {
+  "q": "How many corrective work orders did FPSO Orchid have in 2025?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.fact_work_order f JOIN fleet_workshop.gold.dim_vessel v USING (vessel_id) WHERE f.is_corrective AND v.vessel_name='FPSO Orchid' AND YEAR(f.opened_date)=2025"
+ },
+ {
+  "q": "Which process system has the highest average cost per work order?",
+  "sql": "SELECT e.system_name, SUM(f.total_cost_usd)/COUNT(*) AS c FROM fleet_workshop.gold.fact_work_order f JOIN fleet_workshop.gold.dim_equipment e ON f.equipment_id=e.equipment_id GROUP BY e.system_name ORDER BY c DESC LIMIT 1"
+ },
+ {
+  "q": "What share of active assets on FPSO Cendana are criticality A?",
+  "sql": "SELECT SUM(CASE WHEN criticality='A' THEN 1 ELSE 0 END)/COUNT(*) FROM fleet_workshop.gold.dim_equipment e JOIN fleet_workshop.gold.dim_vessel v USING (vessel_id) WHERE v.vessel_name='FPSO Cendana' AND NOT e.is_decommissioned"
+ },
+ {
+  "q": "What was the total spare parts cost on corrective work orders in 2026?",
+  "sql": "SELECT SUM(parts_cost_usd) FROM fleet_workshop.gold.fact_work_order WHERE is_corrective AND YEAR(opened_date)=2026"
+ },
+ {
+  "q": "Which month in 2025 had the most work orders?",
+  "sql": "SELECT DATE_TRUNC('MONTH', opened_date) FROM fleet_workshop.gold.fact_work_order WHERE YEAR(opened_date)=2025 GROUP BY 1 ORDER BY COUNT(*) DESC LIMIT 1"
+ },
+ {
+  "q": "Which engineer was assigned to the most work orders?",
+  "decline": true
+ }
+]

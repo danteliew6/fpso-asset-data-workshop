@@ -1,0 +1,47 @@
+[
+ {
+  "q": "How many active assets are there in total?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.dim_equipment WHERE NOT is_decommissioned"
+ },
+ {
+  "q": "How many active assets does each region have?",
+  "sql": "SELECT v.region, COUNT(*) FROM fleet_workshop.gold.dim_equipment e JOIN fleet_workshop.gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned GROUP BY v.region"
+ },
+ {
+  "q": "Which vessel has the most active criticality A assets?",
+  "sql": "SELECT v.vessel_name FROM fleet_workshop.gold.dim_equipment e JOIN fleet_workshop.gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned AND e.criticality='A' GROUP BY v.vessel_name ORDER BY COUNT(*) DESC LIMIT 1"
+ },
+ {
+  "q": "What is the average age in years of active assets by process system?",
+  "sql": "SELECT system_name, AVG(age_years) FROM fleet_workshop.gold.dim_equipment WHERE NOT is_decommissioned GROUP BY system_name"
+ },
+ {
+  "q": "How many active assets are out of service on each vessel?",
+  "sql": "SELECT v.vessel_name, COUNT(*) FROM fleet_workshop.gold.dim_equipment e JOIN fleet_workshop.gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned AND e.status='Out of Service' GROUP BY v.vessel_name"
+ },
+ {
+  "q": "Which manufacturer supplies the most active equipment?",
+  "sql": "SELECT d.vendor_name FROM fleet_workshop.gold.dim_equipment e JOIN fleet_workshop.gold.dim_vendor d USING (vendor_id) WHERE NOT e.is_decommissioned GROUP BY d.vendor_name ORDER BY COUNT(*) DESC LIMIT 1"
+ },
+ {
+  "q": "How many active assets were installed in 2020 or later?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.dim_equipment WHERE NOT is_decommissioned AND install_date >= '2020-01-01'"
+ },
+ {
+  "q": "Which equipment class has the largest estimated hours for its overhaul task?",
+  "sql": "SELECT equipment_class FROM fleet_workshop.gold.dim_task WHERE task_name LIKE '%Overhaul%' ORDER BY est_hours DESC LIMIT 1"
+ },
+ {
+  "q": "How many tasks are in the maintenance task library for each discipline?",
+  "sql": "SELECT discipline, COUNT(*) FROM fleet_workshop.gold.dim_task GROUP BY discipline"
+ },
+ {
+  "q": "What share of active assets are criticality A?",
+  "sql": "SELECT SUM(CASE WHEN criticality='A' THEN 1 ELSE 0 END)/COUNT(*) FROM fleet_workshop.gold.dim_equipment WHERE NOT is_decommissioned"
+ },
+ {
+  "q": "Who is the responsible engineer for equipment 01-GC-K-1101?",
+  "sql": "",
+  "decline": true
+ }
+]

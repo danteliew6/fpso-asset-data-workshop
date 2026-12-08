@@ -1,0 +1,15 @@
+{
+  "comment": "Workshop lab 6b: governed 'virtual model' for the fleet assistant",
+  "config": {
+    "routing": {
+      "destinations": [
+        {
+          "destination_type": "DESTINATION_TYPE_PAY_PER_TOKEN_FOUNDATION_MODEL",
+          "name": "system.ai.databricks-qwen35-122b-a10b",
+          "pay_per_token_config": {"model": "models/system.ai.databricks-qwen35-122b-a10b"},
+          "traffic_percentage": 100
+        }
+      ]
+    }
+  }
+}

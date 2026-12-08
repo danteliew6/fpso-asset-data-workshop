@@ -1,0 +1,9 @@
+# Spares & Vendors: add these under Configure > Data (Add tables / metric views)
+# Replace <catalog> and <schema_prefix> (use an empty prefix for shared schemas)
+
+<catalog>.<schema_prefix>gold.dim_part    [table]  Spare-parts catalogue, one row per part. unit_cost_usd in USD, lead_time_days in days, stock_qty units on hand. equipment_class is the class the part fits.
+<catalog>.<schema_prefix>gold.dim_vendor    [table]  Vendor master: name, country, category (OEM, Distributor, Service) and approval flag
+<catalog>.<schema_prefix>gold.dim_equipment    [table]  Equipment register (use equipment_class to link parts to installed equipment)
+
+# Joins (Configure > Data > table > Join relationships, many-to-one)
+<catalog>.<schema_prefix>gold.dim_part.vendor_id = <catalog>.<schema_prefix>gold.dim_vendor.vendor_id

@@ -1,0 +1,47 @@
+[
+ {
+  "q": "How many parts are in the catalogue?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.dim_part"
+ },
+ {
+  "q": "How many parts are out of stock?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.dim_part WHERE stock_qty = 0"
+ },
+ {
+  "q": "What are the 5 most expensive parts by unit cost?",
+  "sql": "SELECT part_no FROM fleet_workshop.gold.dim_part ORDER BY unit_cost_usd DESC LIMIT 5"
+ },
+ {
+  "q": "What is the average lead time in days by vendor country?",
+  "sql": "SELECT v.country, AVG(p.lead_time_days) FROM fleet_workshop.gold.dim_part p JOIN fleet_workshop.gold.dim_vendor v USING (vendor_id) GROUP BY v.country"
+ },
+ {
+  "q": "How many vendors are not approved?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.dim_vendor WHERE NOT approved_flag"
+ },
+ {
+  "q": "Which vendor supplies the most parts?",
+  "sql": "SELECT v.vendor_name FROM fleet_workshop.gold.dim_part p JOIN fleet_workshop.gold.dim_vendor v USING (vendor_id) GROUP BY v.vendor_name ORDER BY COUNT(*) DESC LIMIT 1"
+ },
+ {
+  "q": "What is the total value of stock on hand in USD?",
+  "sql": "SELECT SUM(unit_cost_usd * stock_qty) FROM fleet_workshop.gold.dim_part"
+ },
+ {
+  "q": "What is the average unit cost of parts from approved vendors only?",
+  "sql": "SELECT AVG(p.unit_cost_usd) FROM fleet_workshop.gold.dim_part p JOIN fleet_workshop.gold.dim_vendor v USING (vendor_id) WHERE v.approved_flag"
+ },
+ {
+  "q": "How many parts have a lead time of 60 days or more and fewer than 5 units in stock?",
+  "sql": "SELECT COUNT(*) FROM fleet_workshop.gold.dim_part WHERE lead_time_days >= 60 AND stock_qty < 5"
+ },
+ {
+  "q": "Which vendor category has the highest average part unit cost?",
+  "sql": "SELECT v.category FROM fleet_workshop.gold.dim_part p JOIN fleet_workshop.gold.dim_vendor v USING (vendor_id) GROUP BY v.category ORDER BY AVG(p.unit_cost_usd) DESC LIMIT 1"
+ },
+ {
+  "q": "What will our spare parts spend be next quarter?",
+  "sql": "",
+  "decline": true
+ }
+]

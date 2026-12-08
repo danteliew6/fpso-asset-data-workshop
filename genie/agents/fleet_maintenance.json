@@ -1,0 +1,200 @@
+{
+ "title": "Fleet Maintenance",
+ "description": "Governed Q&A over fleet maintenance KPIs (work orders, downtime, cost) using certified metric views. Workshop data is synthetic.",
+ "tables": [
+  {
+   "name": "gold.dim_vendor",
+   "description": "Equipment manufacturers and suppliers"
+  },
+  {
+   "name": "gold.dim_vessel",
+   "description": "Vessels (name, region, type)"
+  },
+  {
+   "name": "gold.dim_equipment",
+   "description": "Equipment register, one row per item, latest version"
+  }
+ ],
+ "metric_views": [
+  {
+   "name": "gold.mv_assets",
+   "description": "Equipment register KPIs: assets, critical share, age, by vessel, system, class, status, manufacturer"
+  },
+  {
+   "name": "gold.mv_maintenance",
+   "description": "Maintenance work-order KPIs: work orders, corrective share, downtime, cost, by vessel, region, system, class, failure mode, time"
+  }
+ ],
+ "instructions": [
+  "You answer questions about maintenance work orders and the equipment register for a fleet of floating production vessels (fictional workshop data).",
+  "Use the metric views mv_maintenance (work orders, downtime, cost) and mv_assets (equipment register) for KPIs. Always query metric view measures with MEASURE() and GROUP BY ALL.",
+  "Data covers work orders opened from 2024-01 to 2026-11. 'This year' means 2026. Costs are in USD. Downtime is in hours. Criticality A is the most critical equipment, C the least.",
+  "Definitions: 'corrective' = wo_type CM (unplanned). 'Planned' = PM. 'Open' work order = no closed date. 'Active asset' = not decommissioned.",
+  "When a question asks 'which' or 'top N', return the names/tags with the measure, ordered descending, limited to exactly N rows (use ROW_NUMBER or LIMIT; if there is a tie at the cutoff, break it alphabetically and mention the tie in the text). For 'how many assets' use Active Assets unless the user says 'including decommissioned'.",
+  "Do not forecast or predict. If asked for a forecast, a future value, or anything the data cannot answer (weather, people, PM compliance which needs due dates), do not run a query: reply that it cannot be answered from this data and offer the closest historical metric.",
+  "Average age and criticality questions about equipment come from mv_assets. Failure modes only exist on corrective work orders.",
+  "Return shares, ratios and rates as a fraction between 0 and 1 in the result column (do not multiply by 100); state the percentage in your text answer."
+ ],
+ "example_sqls": [
+  {
+   "q": "Work orders and downtime hours by region",
+   "sql": "SELECT Region, MEASURE(`Work Orders`) AS work_orders, MEASURE(`Downtime Hours`) AS downtime_hours FROM {C}.{P}gold.mv_maintenance GROUP BY ALL ORDER BY work_orders DESC"
+  },
+  {
+   "q": "Corrective share by process system",
+   "sql": "SELECT System, MEASURE(`Corrective Share`) AS corrective_share FROM {C}.{P}gold.mv_maintenance GROUP BY ALL ORDER BY corrective_share DESC"
+  },
+  {
+   "q": "Maintenance cost by failure mode",
+   "sql": "SELECT `Failure Mode`, MEASURE(`Maintenance Cost USD`) AS cost_usd FROM {C}.{P}gold.mv_maintenance WHERE `Failure Mode` <> 'None recorded' GROUP BY ALL ORDER BY cost_usd DESC"
+  },
+  {
+   "q": "Assets by criticality and status",
+   "sql": "SELECT Criticality, Status, MEASURE(`Active Assets`) AS active_assets FROM {C}.{P}gold.mv_assets GROUP BY ALL ORDER BY ALL"
+  },
+  {
+   "q": "Work orders by quarter and type",
+   "sql": "SELECT `Opened Quarter`, `Work Order Type`, MEASURE(`Work Orders`) AS work_orders FROM {C}.{P}gold.mv_maintenance GROUP BY ALL ORDER BY ALL"
+  },
+  {
+   "q": "Critical equipment work orders by vessel in 2026",
+   "sql": "SELECT Vessel, MEASURE(`Critical Equipment Work Orders`) AS critical_wos FROM {C}.{P}gold.mv_maintenance WHERE `Opened Year` = 2026 GROUP BY ALL ORDER BY critical_wos DESC"
+  }
+ ],
+ "join_specs": [
+  {
+   "left": "gold.dim_equipment",
+   "right": "gold.dim_vessel",
+   "on": "vessel_id"
+  },
+  {
+   "left": "gold.dim_equipment",
+   "right": "gold.dim_vendor",
+   "on": "vendor_id"
+  }
+ ],
+ "sample_questions": [
+  "Which vessel has the highest corrective share?",
+  "What is the maintenance cost trend by quarter?",
+  "Which equipment class has the most downtime?",
+  "How many criticality A assets does each vessel have?"
+ ],
+ "benchmarks": [
+  {
+   "q": "How many work orders are there in total?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}gold.fact_work_order",
+   "decline": false
+  },
+  {
+   "q": "What is the corrective share of work orders by vessel?",
+   "sql": "SELECT v.vessel_name, SUM(CASE WHEN f.is_corrective THEN 1 ELSE 0 END)/COUNT(*) FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_vessel v USING (vessel_id) GROUP BY v.vessel_name",
+   "decline": false
+  },
+  {
+   "q": "Which vessel had the most downtime hours?",
+   "sql": "SELECT v.vessel_name FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_vessel v USING (vessel_id) GROUP BY v.vessel_name ORDER BY SUM(f.downtime_hours) DESC LIMIT 1",
+   "decline": false
+  },
+  {
+   "q": "What was the total maintenance cost in 2025?",
+   "sql": "SELECT SUM(total_cost_usd) FROM {C}.{P}gold.fact_work_order WHERE YEAR(opened_date)=2025",
+   "decline": false
+  },
+  {
+   "q": "What are the top 5 failure modes by number of corrective work orders?",
+   "sql": "SELECT failure_mode, COUNT(*) FROM {C}.{P}gold.fact_work_order WHERE is_corrective AND failure_mode IS NOT NULL GROUP BY failure_mode ORDER BY 2 DESC LIMIT 5",
+   "decline": false
+  },
+  {
+   "q": "How many active criticality A assets are out of service?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}gold.dim_equipment WHERE criticality='A' AND status='Out of Service' AND NOT is_decommissioned",
+   "decline": false
+  },
+  {
+   "q": "What is the average downtime per corrective work order in the Gas Compression system?",
+   "sql": "SELECT SUM(f.downtime_hours)/COUNT(*) FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_equipment e USING (equipment_id) WHERE f.is_corrective AND e.system_name='Gas Compression'",
+   "decline": false
+  },
+  {
+   "q": "How many active assets does each vessel have?",
+   "sql": "SELECT v.vessel_name, COUNT(*) FROM {C}.{P}gold.dim_equipment e JOIN {C}.{P}gold.dim_vessel v USING (vessel_id) WHERE NOT e.is_decommissioned GROUP BY v.vessel_name",
+   "decline": false
+  },
+  {
+   "q": "Which equipment class has the highest average age?",
+   "sql": "SELECT equipment_class FROM {C}.{P}gold.dim_equipment WHERE NOT is_decommissioned GROUP BY equipment_class ORDER BY AVG(age_years) DESC LIMIT 1",
+   "decline": false
+  },
+  {
+   "q": "Show the monthly maintenance cost for 2026.",
+   "sql": "SELECT DATE_TRUNC('MONTH', opened_date), SUM(total_cost_usd) FROM {C}.{P}gold.fact_work_order WHERE YEAR(opened_date)=2026 GROUP BY 1",
+   "decline": false
+  },
+  {
+   "q": "What is the cost per work order by region?",
+   "sql": "SELECT v.region, SUM(f.total_cost_usd)/COUNT(*) FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_vessel v USING (vessel_id) GROUP BY v.region",
+   "decline": false
+  },
+  {
+   "q": "How many work orders are still open?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}gold.fact_work_order WHERE closed_date IS NULL",
+   "decline": false
+  },
+  {
+   "q": "Which 5 manufacturers have the most corrective work orders?",
+   "sql": "SELECT d.vendor_name, COUNT(*) FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_equipment e USING (equipment_id) JOIN {C}.{P}gold.dim_vendor d ON e.vendor_id=d.vendor_id WHERE f.is_corrective GROUP BY d.vendor_name ORDER BY 2 DESC LIMIT 5",
+   "decline": false
+  },
+  {
+   "q": "What share of all work is planned maintenance?",
+   "sql": "SELECT SUM(CASE WHEN wo_type='PM' THEN 1 ELSE 0 END)/COUNT(*) FROM {C}.{P}gold.fact_work_order",
+   "decline": false
+  },
+  {
+   "q": "Which 5 equipment tags have the most corrective work orders?",
+   "sql": "SELECT e.tag, COUNT(*) FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_equipment e USING (equipment_id) WHERE f.is_corrective GROUP BY e.tag ORDER BY 2 DESC, 1 LIMIT 5",
+   "decline": false
+  },
+  {
+   "q": "What will the downtime be next year for FPSO Meridian?",
+   "sql": null,
+   "decline": true
+  },
+  {
+   "q": "How many corrective work orders did FPSO Orchid have in 2025?",
+   "sql": "SELECT COUNT(*) FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_vessel v USING (vessel_id) WHERE f.is_corrective AND v.vessel_name='FPSO Orchid' AND YEAR(f.opened_date)=2025",
+   "decline": false,
+   "heldout": true
+  },
+  {
+   "q": "Which process system has the highest average cost per work order?",
+   "sql": "SELECT e.system_name, SUM(f.total_cost_usd)/COUNT(*) AS c FROM {C}.{P}gold.fact_work_order f JOIN {C}.{P}gold.dim_equipment e ON f.equipment_id=e.equipment_id GROUP BY e.system_name ORDER BY c DESC LIMIT 1",
+   "decline": false,
+   "heldout": true
+  },
+  {
+   "q": "What share of active assets on FPSO Cendana are criticality A?",
+   "sql": "SELECT SUM(CASE WHEN criticality='A' THEN 1 ELSE 0 END)/COUNT(*) FROM {C}.{P}gold.dim_equipment e JOIN {C}.{P}gold.dim_vessel v USING (vessel_id) WHERE v.vessel_name='FPSO Cendana' AND NOT e.is_decommissioned",
+   "decline": false,
+   "heldout": true
+  },
+  {
+   "q": "What was the total spare parts cost on corrective work orders in 2026?",
+   "sql": "SELECT SUM(parts_cost_usd) FROM {C}.{P}gold.fact_work_order WHERE is_corrective AND YEAR(opened_date)=2026",
+   "decline": false,
+   "heldout": true
+  },
+  {
+   "q": "Which month in 2025 had the most work orders?",
+   "sql": "SELECT DATE_TRUNC('MONTH', opened_date) FROM {C}.{P}gold.fact_work_order WHERE YEAR(opened_date)=2025 GROUP BY 1 ORDER BY COUNT(*) DESC LIMIT 1",
+   "decline": false,
+   "heldout": true
+  },
+  {
+   "q": "Which engineer was assigned to the most work orders?",
+   "sql": null,
+   "decline": true,
+   "heldout": true
+  }
+ ]
+}
