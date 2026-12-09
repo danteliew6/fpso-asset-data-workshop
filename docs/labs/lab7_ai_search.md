@@ -48,7 +48,7 @@ Wait until the "is it ready?" query in the notebook returns a row.
 - **`ai_search()`** (last cell): one call that retrieves, generates filters from the question and returns a cited answer. **Not tested**: the "AI Search" preview was not enabled in the reference workspace (error *AI Search Preview is not enabled*). Requires a workspace admin to enable it.
 - **`ai_prep_search`** (managed chunking with table summaries): **not tested**, same reason (*AI Prep Search Preview is not enabled*). A ready-to-run cell is in the notebook.
 - **Keep it fresh:** add a PDF, re-run Lab 4 parse, rebuild `doc_chunks`, then `databricks vector-search-indexes sync-index <index>` (non-SQL; or schedule in a Job).
-- **Knowledge Assistant** (UI, Agent Bricks) over the same Volume: not built in this lab.
+- **Knowledge Assistant** (UI, Agent Bricks) is marked a legacy offering in the Azure docs; new low-code agents over documents use Genie agents. Not built in this lab.
 
 ## Non-SQL steps in this lab (summary)
 | Where | Why not SQL | What to use |
